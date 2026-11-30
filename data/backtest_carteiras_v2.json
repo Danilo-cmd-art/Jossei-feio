@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "n_carteiras": 130,
+    "n_carteiras": 131,
     "versao_formula": "v2"
   },
   "carteiras": [
@@ -5839,6 +5839,51 @@
       ],
       "n_posicoes": 5,
       "retorno_carteira": -0.028405
+    },
+    {
+      "semana": "2026-W48",
+      "data_formacao": "2026-11-23",
+      "data_corte_dados": "2026-11-19",
+      "data_vigencia_fim": "2026-11-27",
+      "tickers": [
+        {
+          "ticker": "FIQE3",
+          "score": 77.2727,
+          "preco_entrada": 5.730000019073486,
+          "preco_saida": 6.900000095367432,
+          "retorno_semana": 0.204188
+        },
+        {
+          "ticker": "ALLD3",
+          "score": 76.3636,
+          "preco_entrada": 6.730000019073486,
+          "preco_saida": 7.420000076293945,
+          "retorno_semana": 0.102526
+        },
+        {
+          "ticker": "SLCE3",
+          "score": 70.0,
+          "preco_entrada": 17.530000686645508,
+          "preco_saida": 16.739999771118164,
+          "retorno_semana": -0.045066
+        },
+        {
+          "ticker": "MILS3",
+          "score": 67.2727,
+          "preco_entrada": 16.350000381469727,
+          "preco_saida": 16.399999618530273,
+          "retorno_semana": 0.003058
+        },
+        {
+          "ticker": "MGLU3",
+          "score": 60.9091,
+          "preco_entrada": 8.199999809265137,
+          "preco_saida": 10.59000015258789,
+          "retorno_semana": 0.291463
+        }
+      ],
+      "n_posicoes": 5,
+      "retorno_carteira": 0.111234
     }
   ]
 }

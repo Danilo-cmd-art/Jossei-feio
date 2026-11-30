@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "data_formacao": "2026-11-30",
+    "data_corte_dados": "2026-11-27",
+    "data_vigencia_inicio": "2026-11-30",
+    "data_vigencia_fim": "2026-11-30",
+    "bootstrap_retroativo": false,
+    "n_posicoes": 5,
+    "peso_por_posicao": 0.2,
+    "versao_formula": "v2"
+  },
+  "tickers": [
+    {
+      "ticker": "FIQE3",
+      "rank_na_formacao": 1,
+      "score_na_formacao": 86.0714,
+      "preco_entrada": 6.900000095367432,
+      "preco_atual": 6.900000095367432,
+      "retorno_acumulado": 0.0,
+      "is_stale": false,
+      "peso": 0.2
+    },
+    {
+      "ticker": "ALLD3",
+      "rank_na_formacao": 2,
+      "score_na_formacao": 76.0714,
+      "preco_entrada": 7.420000076293945,
+      "preco_atual": 7.420000076293945,
+      "retorno_acumulado": 0.0,
+      "is_stale": false,
+      "peso": 0.2
+    },
+    {
+      "ticker": "ARML3",
+      "rank_na_formacao": 3,
+      "score_na_formacao": 70.1786,
+      "preco_entrada": 4.900000095367432,
+      "preco_atual": 4.900000095367432,
+      "retorno_acumulado": 0.0,
+      "is_stale": false,
+      "peso": 0.2
+    },
+    {
+      "ticker": "HAPV3",
+      "rank_na_formacao": 4,
+      "score_na_formacao": 65.3571,
+      "preco_entrada": 7.150000095367432,
+      "preco_atual": 7.150000095367432,
+      "retorno_acumulado": 0.0,
+      "is_stale": false,
+      "peso": 0.2
+    },
+    {
+      "ticker": "FLRY3",
+      "rank_na_formacao": 5,
+      "score_na_formacao": 61.7857,
+      "preco_entrada": 24.299999237060547,
+      "preco_atual": 24.299999237060547,
+      "retorno_acumulado": 0.0,
+      "is_stale": false,
+      "peso": 0.2
+    }
+  ],
+  "performance_diaria": [],
+  "retorno_acumulado_total": 0.0
+}
