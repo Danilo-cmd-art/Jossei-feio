@@ -10,7 +10,7 @@
     "versao_formula": "v3c",
     "stop_loss_pct": -0.05,
     "redistribuicao": "positivas_cap_2x",
-    "ultima_atualizacao": "2026-12-02T12:45:03",
+    "ultima_atualizacao": "2026-12-02T13:20:41",
     "modo_atualizacao": "intraday"
   },
   "tickers": [
@@ -31,8 +31,8 @@
       "rank_na_formacao": 2,
       "score_na_formacao": 76.0714,
       "preco_entrada": 7.420000076293945,
-      "preco_atual": 8.1899995803833,
-      "retorno_acumulado": 0.103774,
+      "preco_atual": 8.220000267028809,
+      "retorno_acumulado": 0.107817,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -43,8 +43,8 @@
       "rank_na_formacao": 3,
       "score_na_formacao": 70.1786,
       "preco_entrada": 4.900000095367432,
-      "preco_atual": 5.190000057220459,
-      "retorno_acumulado": 0.059184,
+      "preco_atual": 5.179999828338623,
+      "retorno_acumulado": 0.057143,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -55,8 +55,8 @@
       "rank_na_formacao": 4,
       "score_na_formacao": 65.3571,
       "preco_entrada": 7.150000095367432,
-      "preco_atual": 7.170000076293945,
-      "retorno_acumulado": 0.002797,
+      "preco_atual": 7.150000095367432,
+      "retorno_acumulado": 0.0,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -67,8 +67,8 @@
       "rank_na_formacao": 5,
       "score_na_formacao": 61.7857,
       "preco_entrada": 24.299999237060547,
-      "preco_atual": 23.770000457763672,
-      "retorno_acumulado": -0.021811,
+      "preco_atual": 23.610000610351562,
+      "retorno_acumulado": -0.028395,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -89,16 +89,16 @@
     },
     {
       "data": "2026-12-02",
-      "retorno_dia": 0.012936,
-      "retorno_acumulado": 0.028209,
+      "retorno_dia": 0.011482,
+      "retorno_acumulado": 0.026733,
       "modo": "intraday",
       "benchmarks": {
-        "ibov": -0.01226809954751129,
+        "ibov": -0.011850077771493273,
         "smll": 0.00018515410246666697,
         "cdi": 0.001524413957286752
       }
     }
   ],
-  "retorno_acumulado_total": 0.028209,
+  "retorno_acumulado_total": 0.026733,
   "stops_semana": []
 }
