@@ -18,8 +18,8 @@
       "preco_ref_dia": 6.900000095367432,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 6.889999866485596,
-      "ret_acumulado": -0.001449,
+      "preco_atual": 6.920000076293945,
+      "ret_acumulado": 0.002899,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -33,8 +33,8 @@
       "preco_ref_dia": 7.420000076293945,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.960000038146973,
-      "ret_acumulado": 0.072776,
+      "preco_atual": 7.940000057220459,
+      "ret_acumulado": 0.070081,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -48,8 +48,8 @@
       "preco_ref_dia": 4.900000095367432,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 4.789999961853027,
-      "ret_acumulado": -0.022449,
+      "preco_atual": 4.769999980926514,
+      "ret_acumulado": -0.026531,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -63,8 +63,8 @@
       "preco_ref_dia": 7.150000095367432,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.039999961853027,
-      "ret_acumulado": -0.015385,
+      "preco_atual": 7.489999771118164,
+      "ret_acumulado": 0.047552,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -78,8 +78,8 @@
       "preco_ref_dia": 24.299999237060547,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 23.350000381469727,
-      "ret_acumulado": -0.039095,
+      "preco_atual": 23.229999542236328,
+      "ret_acumulado": -0.044033,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -108,11 +108,11 @@
     },
     {
       "data": "2026-12-04",
-      "retorno_dia": -0.0,
-      "retorno_acumulado": -0.00112,
+      "retorno_dia": 0.011126,
+      "retorno_acumulado": 0.009994,
       "modo": "intraday"
     }
   ],
-  "ultima_atualizacao": "2026-12-04T10:30:40",
+  "ultima_atualizacao": "2026-12-04T21:21:50",
   "modo_ultima_atualizacao": "intraday"
 }
