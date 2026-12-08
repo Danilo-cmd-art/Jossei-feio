@@ -18,8 +18,8 @@
       "preco_ref_dia": 6.909999847412109,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 6.909999847412109,
-      "ret_acumulado": 0.0,
+      "preco_atual": 6.949999809265137,
+      "ret_acumulado": 0.005789,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -33,8 +33,8 @@
       "preco_ref_dia": 3.7699999809265137,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 3.7699999809265137,
-      "ret_acumulado": 0.0,
+      "preco_atual": 3.819999933242798,
+      "ret_acumulado": 0.013263,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -48,8 +48,8 @@
       "preco_ref_dia": 7.960000038146973,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.960000038146973,
-      "ret_acumulado": 0.0,
+      "preco_atual": 7.710000038146973,
+      "ret_acumulado": -0.031407,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -63,8 +63,8 @@
       "preco_ref_dia": 4.650000095367432,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 4.650000095367432,
-      "ret_acumulado": 0.0,
+      "preco_atual": 4.619999885559082,
+      "ret_acumulado": -0.006452,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -78,8 +78,8 @@
       "preco_ref_dia": 7.360000133514404,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.360000133514404,
-      "ret_acumulado": 0.0,
+      "preco_atual": 7.320000171661377,
+      "ret_acumulado": -0.005435,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -87,7 +87,14 @@
   ],
   "stops_semana": [],
   "dias_processados": [],
-  "performance_diaria": [],
-  "ultima_atualizacao": "2026-12-07T03:00:14",
-  "modo_ultima_atualizacao": "nova_semana"
+  "performance_diaria": [
+    {
+      "data": "2026-12-08",
+      "retorno_dia": -0.004848,
+      "retorno_acumulado": -0.004848,
+      "modo": "intraday"
+    }
+  ],
+  "ultima_atualizacao": "2026-12-08T02:46:34",
+  "modo_ultima_atualizacao": "intraday"
 }
