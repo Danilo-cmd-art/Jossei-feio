@@ -10,7 +10,7 @@
     "versao_formula": "v3c",
     "stop_loss_pct": -0.05,
     "redistribuicao": "positivas_cap_2x",
-    "ultima_atualizacao": "2026-12-15T11:45:02",
+    "ultima_atualizacao": "2026-12-15T12:17:39",
     "modo_atualizacao": "intraday"
   },
   "tickers": [
@@ -84,7 +84,7 @@
       "benchmarks": {
         "ibov": -0.01217641303166106,
         "smll": 0.0015306278150908348,
-        "cdi": 0.0005078800000000161
+        "cdi": 0.0010160179420943827
       }
     }
   ],
