@@ -33,8 +33,8 @@
       "preco_ref_dia": 7.269999980926514,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.670000076293945,
-      "ret_acumulado": 0.055021,
+      "preco_atual": 7.630000114440918,
+      "ret_acumulado": 0.049519,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -48,8 +48,8 @@
       "preco_ref_dia": 3.759999990463257,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 3.9000000953674316,
-      "ret_acumulado": 0.037234,
+      "preco_atual": 3.890000104904175,
+      "ret_acumulado": 0.034574,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -78,8 +78,8 @@
       "preco_ref_dia": 16.56999969482422,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 16.6299991607666,
-      "ret_acumulado": 0.003621,
+      "preco_atual": 16.610000610351562,
+      "ret_acumulado": 0.002414,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -108,11 +108,11 @@
     },
     {
       "data": "2026-12-18",
-      "retorno_dia": 0.001176,
-      "retorno_acumulado": -0.004711,
+      "retorno_dia": -0.000709,
+      "retorno_acumulado": -0.006584,
       "modo": "intraday"
     }
   ],
-  "ultima_atualizacao": "2026-12-18T18:04:43",
+  "ultima_atualizacao": "2026-12-18T18:36:16",
   "modo_ultima_atualizacao": "intraday"
 }

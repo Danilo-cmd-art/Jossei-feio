@@ -10,7 +10,7 @@
     "versao_formula": "v3c",
     "stop_loss_pct": -0.05,
     "redistribuicao": "positivas_cap_2x",
-    "ultima_atualizacao": "2026-12-18T18:04:43",
+    "ultima_atualizacao": "2026-12-18T18:36:16",
     "modo_atualizacao": "intraday"
   },
   "tickers": [
@@ -31,8 +31,8 @@
       "rank_na_formacao": 2,
       "score_na_formacao": 75.0,
       "preco_entrada": 7.269999980926514,
-      "preco_atual": 7.670000076293945,
-      "retorno_acumulado": 0.055021,
+      "preco_atual": 7.630000114440918,
+      "retorno_acumulado": 0.049519,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -43,8 +43,8 @@
       "rank_na_formacao": 3,
       "score_na_formacao": 73.75,
       "preco_entrada": 3.759999990463257,
-      "preco_atual": 3.9000000953674316,
-      "retorno_acumulado": 0.037234,
+      "preco_atual": 3.890000104904175,
+      "retorno_acumulado": 0.034574,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -67,8 +67,8 @@
       "rank_na_formacao": 5,
       "score_na_formacao": 53.75,
       "preco_entrada": 16.56999969482422,
-      "preco_atual": 16.6299991607666,
-      "retorno_acumulado": 0.003621,
+      "preco_atual": 16.610000610351562,
+      "retorno_acumulado": 0.002414,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -111,16 +111,16 @@
     },
     {
       "data": "2026-12-18",
-      "retorno_dia": 0.001176,
-      "retorno_acumulado": -0.004711,
+      "retorno_dia": -0.000709,
+      "retorno_acumulado": -0.006584,
       "modo": "intraday",
       "benchmarks": {
-        "ibov": -0.0041614834537557766,
-        "smll": 0.014693902463329023,
+        "ibov": -0.005246116343563423,
+        "smll": 0.011734709447743796,
         "cdi": 0.00203306817664739
       }
     }
   ],
-  "retorno_acumulado_total": -0.004711,
+  "retorno_acumulado_total": -0.006584,
   "stops_semana": []
 }
