@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "data_geracao": "2026-12-14",
-    "janela_inicio": "2024-12-14",
-    "janela_fim": "2026-12-14",
-    "n_semanas_simuladas": 133,
+    "data_geracao": "2026-12-21",
+    "janela_inicio": "2024-12-21",
+    "janela_fim": "2026-12-21",
+    "n_semanas_simuladas": 134,
     "universo_versao": "v2-2026-12",
     "modo": "incremental",
     "versao_formula": "v2",
@@ -13,40 +13,46 @@
     ]
   },
   "metricas_estrategia": {
-    "retorno_total": 0.048921,
-    "retorno_anualizado": 0.018849,
-    "retorno_medio_semanal": 0.002796,
-    "volatilidade_anualizada": 0.470667,
+    "retorno_total": 0.040099,
+    "retorno_anualizado": 0.015374,
+    "retorno_medio_semanal": 0.002712,
+    "volatilidade_anualizada": 0.468946,
     "max_drawdown": -0.532146,
     "data_max_drawdown": "2026-10-26",
-    "sharpe_ratio": -0.183,
-    "win_rate_semanal": 0.5338,
-    "hit_rate_vs_smll": 0.4962,
-    "beta_vs_ibov": 1.7148,
+    "sharpe_ratio": -0.2713,
+    "win_rate_semanal": 0.5299,
+    "hit_rate_vs_smll": 0.4851,
+    "beta_vs_ibov": 1.7102,
     "n_semanas_positivas": 71,
-    "n_semanas_negativas": 62
+    "n_semanas_negativas": 63
   },
   "metricas_benchmarks": {
     "ibov": {
-      "retorno_total": 0.40054,
-      "retorno_anualizado": 0.14077,
-      "volatilidade_anualizada": 0.197141,
-      "sharpe_ratio": 0.1814,
+      "retorno_total": 0.417867,
+      "retorno_anualizado": 0.1451,
+      "volatilidade_anualizada": 0.196165,
+      "sharpe_ratio": 0.0128,
       "max_drawdown": -0.174455
     },
     "smll": {
-      "retorno_total": 0.209747,
-      "retorno_anualizado": 0.077288,
-      "volatilidade_anualizada": 0.309478,
-      "sharpe_ratio": -0.0895,
+      "retorno_total": 0.269956,
+      "retorno_anualizado": 0.097176,
+      "volatilidade_anualizada": 0.307912,
+      "sharpe_ratio": -0.1475,
       "max_drawdown": -0.296714
     },
-    "cdi": {}
+    "cdi": {
+      "retorno_total": 0.339614,
+      "retorno_anualizado": 0.120149,
+      "volatilidade_anualizada": 0.009632,
+      "sharpe_ratio": -2.3295,
+      "max_drawdown": 0.0
+    }
   },
   "alphas": {
-    "vs_ibov": -0.121921,
-    "vs_smll": -0.058439,
-    "vs_cdi": 0.018849
+    "vs_ibov": -0.129726,
+    "vs_smll": -0.081802,
+    "vs_cdi": -0.104775
   },
   "equity_curve": [
     {
@@ -255,730 +261,737 @@
     {
       "data": "2024-12-20",
       "valor_estrategia": 91.3752,
-      "valor_ibov": 98.82,
-      "valor_smll": 98.3096,
+      "valor_ibov": 100.0,
+      "valor_smll": 100.0,
       "valor_cdi": 100.0
     },
     {
       "data": "2024-12-27",
       "valor_estrategia": 90.2216,
-      "valor_ibov": 98.0706,
-      "valor_smll": 96.5732,
-      "valor_cdi": 100.0
+      "valor_ibov": 99.5876,
+      "valor_smll": 99.9417,
+      "valor_cdi": 100.1822
     },
     {
       "data": "2025-01-03",
       "valor_estrategia": 89.6284,
-      "valor_ibov": 96.0092,
-      "valor_smll": 95.0817,
-      "valor_cdi": 100.0
+      "valor_ibov": 97.4944,
+      "valor_smll": 98.3982,
+      "valor_cdi": 100.4104
     },
     {
       "data": "2025-01-10",
       "valor_estrategia": 87.0554,
-      "valor_ibov": 94.995,
-      "valor_smll": 95.1937,
-      "valor_cdi": 100.0
+      "valor_ibov": 96.4644,
+      "valor_smll": 98.5141,
+      "valor_cdi": 100.6849
     },
     {
       "data": "2025-01-17",
       "valor_estrategia": 91.2726,
-      "valor_ibov": 97.0324,
-      "valor_smll": 96.4623,
-      "valor_cdi": 100.0
+      "valor_ibov": 98.5333,
+      "valor_smll": 99.827,
+      "valor_cdi": 100.9601
     },
     {
       "data": "2025-01-24",
       "valor_estrategia": 90.8988,
-      "valor_ibov": 98.0032,
-      "valor_smll": 98.6582,
-      "valor_cdi": 100.0
+      "valor_ibov": 99.5192,
+      "valor_smll": 102.0994,
+      "valor_cdi": 101.2361
     },
     {
       "data": "2025-01-31",
       "valor_estrategia": 95.4168,
-      "valor_ibov": 100.9253,
-      "valor_smll": 103.1617,
-      "valor_cdi": 100.0
+      "valor_ibov": 102.4865,
+      "valor_smll": 106.76,
+      "valor_cdi": 101.5201
     },
     {
       "data": "2025-02-07",
       "valor_estrategia": 96.4513,
-      "valor_ibov": 99.1011,
-      "valor_smll": 100.9851,
-      "valor_cdi": 100.0
+      "valor_ibov": 100.634,
+      "valor_smll": 104.5075,
+      "valor_cdi": 101.8191
     },
     {
       "data": "2025-02-14",
       "valor_estrategia": 101.9803,
-      "valor_ibov": 100.6666,
-      "valor_smll": 103.7094,
-      "valor_cdi": 100.0
+      "valor_ibov": 102.2238,
+      "valor_smll": 107.3268,
+      "valor_cdi": 102.1191
     },
     {
       "data": "2025-02-21",
       "valor_estrategia": 101.3259,
-      "valor_ibov": 102.5034,
-      "valor_smll": 105.3893,
-      "valor_cdi": 100.0
+      "valor_ibov": 104.0889,
+      "valor_smll": 109.0653,
+      "valor_cdi": 102.4199
     },
     {
       "data": "2025-02-28",
       "valor_estrategia": 92.0632,
-      "valor_ibov": 98.6459,
-      "valor_smll": 99.559,
-      "valor_cdi": 100.0
+      "valor_ibov": 100.1718,
+      "valor_smll": 103.0316,
+      "valor_cdi": 102.7216
     },
     {
       "data": "2025-03-07",
       "valor_estrategia": 94.9726,
-      "valor_ibov": 98.8324,
-      "valor_smll": 101.0461,
-      "valor_cdi": 100.0
+      "valor_ibov": 100.3612,
+      "valor_smll": 104.5706,
+      "valor_cdi": 102.9232
     },
     {
       "data": "2025-03-14",
       "valor_estrategia": 97.5772,
-      "valor_ibov": 103.3182,
-      "valor_smll": 105.7853,
-      "valor_cdi": 100.0
+      "valor_ibov": 104.9164,
+      "valor_smll": 109.4751,
+      "valor_cdi": 103.2264
     },
     {
       "data": "2025-03-21",
       "valor_estrategia": 100.4803,
-      "valor_ibov": 108.8346,
-      "valor_smll": 111.2436,
-      "valor_cdi": 100.0
+      "valor_ibov": 110.5181,
+      "valor_smll": 115.1238,
+      "valor_cdi": 103.5378
     },
     {
       "data": "2025-03-28",
       "valor_estrategia": 102.6429,
-      "valor_ibov": 108.7909,
-      "valor_smll": 112.0659,
-      "valor_cdi": 100.0
+      "valor_ibov": 110.4737,
+      "valor_smll": 115.9748,
+      "valor_cdi": 103.8645
     },
     {
       "data": "2025-04-04",
       "valor_estrategia": 103.6637,
-      "valor_ibov": 103.9759,
-      "valor_smll": 108.1678,
-      "valor_cdi": 100.0
+      "valor_ibov": 105.5843,
+      "valor_smll": 111.9408,
+      "valor_cdi": 104.1923
     },
     {
       "data": "2025-04-11",
       "valor_estrategia": 107.1004,
-      "valor_ibov": 101.2334,
-      "valor_smll": 105.7654,
-      "valor_cdi": 100.0
+      "valor_ibov": 102.7994,
+      "valor_smll": 109.4545,
+      "valor_cdi": 104.5211
     },
     {
       "data": "2025-04-17",
       "valor_estrategia": 109.9313,
-      "valor_ibov": 103.8733,
-      "valor_smll": 111.5698,
-      "valor_cdi": 100.0
+      "valor_ibov": 105.4801,
+      "valor_smll": 115.4614,
+      "valor_cdi": 104.796
     },
     {
       "data": "2025-04-25",
       "valor_estrategia": 110.975,
-      "valor_ibov": 109.072,
-      "valor_smll": 118.5597,
-      "valor_cdi": 100.0
+      "valor_ibov": 110.7592,
+      "valor_smll": 122.695,
+      "valor_cdi": 105.0715
     },
     {
       "data": "2025-05-02",
       "valor_estrategia": 108.349,
-      "valor_ibov": 109.521,
-      "valor_smll": 117.5045,
-      "valor_cdi": 100.0
+      "valor_ibov": 111.2151,
+      "valor_smll": 121.6031,
+      "valor_cdi": 105.3478
     },
     {
       "data": "2025-05-09",
       "valor_estrategia": 111.7386,
-      "valor_ibov": 110.6927,
-      "valor_smll": 118.7432,
-      "valor_cdi": 100.0
+      "valor_ibov": 112.4049,
+      "valor_smll": 122.885,
+      "valor_cdi": 105.6839
     },
     {
       "data": "2025-05-16",
       "valor_estrategia": 114.0062,
-      "valor_ibov": 113.0937,
-      "valor_smll": 122.2967,
-      "valor_cdi": 100.0
+      "valor_ibov": 114.8431,
+      "valor_smll": 126.5625,
+      "valor_cdi": 106.0285
     },
     {
       "data": "2025-05-23",
       "valor_estrategia": 113.8919,
-      "valor_ibov": 111.8681,
-      "valor_smll": 122.2385,
-      "valor_cdi": 100.0
+      "valor_ibov": 113.5985,
+      "valor_smll": 126.5022,
+      "valor_cdi": 106.3742
     },
     {
       "data": "2025-05-30",
       "valor_estrategia": 117.1199,
-      "valor_ibov": 111.6676,
-      "valor_smll": 125.2523,
-      "valor_cdi": 100.0
+      "valor_ibov": 113.3949,
+      "valor_smll": 129.6211,
+      "valor_cdi": 106.721
     },
     {
       "data": "2025-06-06",
       "valor_estrategia": 125.8248,
-      "valor_ibov": 109.7072,
-      "valor_smll": 124.1461,
-      "valor_cdi": 100.0
+      "valor_ibov": 111.4043,
+      "valor_smll": 128.4763,
+      "valor_cdi": 107.069
     },
     {
       "data": "2025-06-13",
       "valor_estrategia": 121.949,
-      "valor_ibov": 110.494,
-      "valor_smll": 122.7729,
-      "valor_cdi": 100.0
+      "valor_ibov": 112.2032,
+      "valor_smll": 127.0553,
+      "valor_cdi": 107.418
     },
     {
       "data": "2025-06-20",
       "valor_estrategia": 119.5681,
-      "valor_ibov": 109.9455,
-      "valor_smll": 122.0254,
-      "valor_cdi": 100.0
+      "valor_ibov": 111.6462,
+      "valor_smll": 126.2817,
+      "valor_cdi": 107.7107
     },
     {
       "data": "2025-06-27",
       "valor_estrategia": 121.0637,
-      "valor_ibov": 108.4785,
-      "valor_smll": 120.0786,
-      "valor_cdi": 100.0
+      "valor_ibov": 110.1565,
+      "valor_smll": 124.2669,
+      "valor_cdi": 108.0675
     },
     {
       "data": "2025-07-04",
       "valor_estrategia": 125.5182,
-      "valor_ibov": 111.9311,
-      "valor_smll": 121.1026,
-      "valor_cdi": 100.0
+      "valor_ibov": 113.6625,
+      "valor_smll": 125.3267,
+      "valor_cdi": 108.4255
     },
     {
       "data": "2025-07-11",
       "valor_estrategia": 121.8985,
-      "valor_ibov": 108.1656,
-      "valor_smll": 117.7045,
-      "valor_cdi": 100.0
+      "valor_ibov": 109.8387,
+      "valor_smll": 121.81,
+      "valor_cdi": 108.7846
     },
     {
       "data": "2025-07-18",
       "valor_estrategia": 115.7718,
-      "valor_ibov": 105.507,
-      "valor_smll": 114.2907,
-      "valor_cdi": 100.0
+      "valor_ibov": 107.139,
+      "valor_smll": 118.2771,
+      "valor_cdi": 109.145
     },
     {
       "data": "2025-07-25",
       "valor_estrategia": 114.583,
-      "valor_ibov": 103.9185,
-      "valor_smll": 111.4088,
-      "valor_cdi": 100.0
+      "valor_ibov": 105.526,
+      "valor_smll": 115.2947,
+      "valor_cdi": 109.5065
     },
     {
       "data": "2025-08-01",
       "valor_estrategia": 115.6495,
-      "valor_ibov": 102.8537,
-      "valor_smll": 110.5849,
-      "valor_cdi": 100.0
+      "valor_ibov": 104.4447,
+      "valor_smll": 114.4421,
+      "valor_cdi": 109.8692
     },
     {
       "data": "2025-08-08",
       "valor_estrategia": 117.8921,
-      "valor_ibov": 105.0504,
-      "valor_smll": 112.4077,
-      "valor_cdi": 100.0
+      "valor_ibov": 106.6754,
+      "valor_smll": 116.3285,
+      "valor_cdi": 110.2332
     },
     {
       "data": "2025-08-15",
       "valor_estrategia": 118.8341,
-      "valor_ibov": 104.9065,
-      "valor_smll": 110.834,
-      "valor_cdi": 100.0
+      "valor_ibov": 106.5293,
+      "valor_smll": 114.6999,
+      "valor_cdi": 110.5983
     },
     {
       "data": "2025-08-22",
       "valor_estrategia": 122.2232,
-      "valor_ibov": 106.1467,
-      "valor_smll": 113.3234,
-      "valor_cdi": 100.0
+      "valor_ibov": 107.7886,
+      "valor_smll": 117.2762,
+      "valor_cdi": 110.9647
     },
     {
       "data": "2025-08-29",
       "valor_estrategia": 125.7858,
-      "valor_ibov": 111.6004,
-      "valor_smll": 120.1454,
-      "valor_cdi": 100.0
+      "valor_ibov": 113.3267,
+      "valor_smll": 124.3361,
+      "valor_cdi": 111.3322
     },
     {
       "data": "2025-09-05",
       "valor_estrategia": 128.2072,
-      "valor_ibov": 112.8592,
-      "valor_smll": 122.6019,
-      "valor_cdi": 100.0
+      "valor_ibov": 114.605,
+      "valor_smll": 126.8783,
+      "valor_cdi": 111.701
     },
     {
       "data": "2025-09-12",
       "valor_estrategia": 134.4055,
-      "valor_ibov": 113.883,
-      "valor_smll": 123.279,
-      "valor_cdi": 100.0
+      "valor_ibov": 115.6446,
+      "valor_smll": 127.5789,
+      "valor_cdi": 112.071
     },
     {
       "data": "2025-09-19",
       "valor_estrategia": 139.3322,
-      "valor_ibov": 116.0421,
-      "valor_smll": 126.0297,
-      "valor_cdi": 100.0
+      "valor_ibov": 117.8371,
+      "valor_smll": 130.4256,
+      "valor_cdi": 112.4422
     },
     {
       "data": "2025-09-26",
       "valor_estrategia": 137.7016,
-      "valor_ibov": 115.9998,
-      "valor_smll": 123.1021,
-      "valor_cdi": 100.0
+      "valor_ibov": 117.7942,
+      "valor_smll": 127.396,
+      "valor_cdi": 112.8147
     },
     {
       "data": "2025-10-03",
       "valor_estrategia": 136.4581,
-      "valor_ibov": 115.1177,
-      "valor_smll": 122.0749,
-      "valor_cdi": 100.0
+      "valor_ibov": 116.8984,
+      "valor_smll": 126.3329,
+      "valor_cdi": 113.1884
     },
     {
       "data": "2025-10-10",
       "valor_estrategia": 130.6524,
-      "valor_ibov": 112.5027,
-      "valor_smll": 116.6834,
-      "valor_cdi": 100.0
+      "valor_ibov": 114.2429,
+      "valor_smll": 120.7533,
+      "valor_cdi": 113.5633
     },
     {
       "data": "2025-10-17",
       "valor_estrategia": 132.6902,
-      "valor_ibov": 113.8452,
-      "valor_smll": 118.3753,
-      "valor_cdi": 100.0
+      "valor_ibov": 115.6062,
+      "valor_smll": 122.5042,
+      "valor_cdi": 113.9395
     },
     {
       "data": "2025-10-24",
       "valor_estrategia": 138.57,
-      "valor_ibov": 117.0251,
-      "valor_smll": 122.1709,
-      "valor_cdi": 100.0
+      "valor_ibov": 118.8353,
+      "valor_smll": 126.4323,
+      "valor_cdi": 114.3169
     },
     {
       "data": "2025-10-31",
       "valor_estrategia": 141.7424,
-      "valor_ibov": 120.0921,
-      "valor_smll": 125.8294,
-      "valor_cdi": 100.0
+      "valor_ibov": 121.9497,
+      "valor_smll": 130.2184,
+      "valor_cdi": 114.6956
     },
     {
       "data": "2025-11-07",
       "valor_estrategia": 140.9855,
-      "valor_ibov": 124.3572,
-      "valor_smll": 127.5579,
-      "valor_cdi": 100.0
+      "valor_ibov": 126.2808,
+      "valor_smll": 132.0071,
+      "valor_cdi": 115.0755
     },
     {
       "data": "2025-11-14",
       "valor_estrategia": 144.9653,
-      "valor_ibov": 127.9256,
-      "valor_smll": 131.0608,
-      "valor_cdi": 100.0
+      "valor_ibov": 129.9044,
+      "valor_smll": 135.6322,
+      "valor_cdi": 115.4567
     },
     {
       "data": "2025-11-21",
       "valor_estrategia": 143.5616,
-      "valor_ibov": 125.9786,
-      "valor_smll": 128.3956,
-      "valor_cdi": 100.0
+      "valor_ibov": 127.9273,
+      "valor_smll": 132.874,
+      "valor_cdi": 115.7753
     },
     {
       "data": "2025-11-28",
       "valor_estrategia": 147.5842,
-      "valor_ibov": 128.9711,
-      "valor_smll": 134.4794,
-      "valor_cdi": 100.0
+      "valor_ibov": 130.9661,
+      "valor_smll": 139.1701,
+      "valor_cdi": 116.1588
     },
     {
       "data": "2025-12-05",
       "valor_estrategia": 144.0306,
-      "valor_ibov": 128.2191,
-      "valor_smll": 130.4879,
-      "valor_cdi": 100.0
+      "valor_ibov": 130.2025,
+      "valor_smll": 135.0394,
+      "valor_cdi": 116.5435
     },
     {
       "data": "2025-12-12",
       "valor_estrategia": 149.2686,
-      "valor_ibov": 125.3422,
-      "valor_smll": 124.4478,
-      "valor_cdi": 100.0
+      "valor_ibov": 127.281,
+      "valor_smll": 128.7886,
+      "valor_cdi": 116.9296
     },
     {
       "data": "2025-12-19",
       "valor_estrategia": 152.6688,
-      "valor_ibov": 124.7784,
-      "valor_smll": 121.6534,
-      "valor_cdi": 100.0
+      "valor_ibov": 126.7086,
+      "valor_smll": 125.8966,
+      "valor_cdi": 117.3169
     },
     {
       "data": "2025-12-26",
       "valor_estrategia": 156.365,
-      "valor_ibov": 127.1282,
-      "valor_smll": 123.9062,
-      "valor_cdi": 100.0
+      "valor_ibov": 129.0947,
+      "valor_smll": 128.2281,
+      "valor_cdi": 117.6406
     },
     {
       "data": "2026-01-02",
       "valor_estrategia": 152.8262,
-      "valor_ibov": 127.194,
-      "valor_smll": 123.5287,
-      "valor_cdi": 100.0
+      "valor_ibov": 129.1615,
+      "valor_smll": 127.8374,
+      "valor_cdi": 117.9653
     },
     {
       "data": "2026-01-09",
       "valor_estrategia": 154.0294,
-      "valor_ibov": 128.9662,
-      "valor_smll": 126.1103,
-      "valor_cdi": 100.0
+      "valor_ibov": 130.9611,
+      "valor_smll": 130.509,
+      "valor_cdi": 118.356
     },
     {
       "data": "2026-01-16",
       "valor_estrategia": 149.5995,
-      "valor_ibov": 130.4408,
-      "valor_smll": 124.5069,
-      "valor_cdi": 100.0
+      "valor_ibov": 132.4585,
+      "valor_smll": 128.8497,
+      "valor_cdi": 118.7481
     },
     {
       "data": "2026-01-23",
       "valor_estrategia": 161.1787,
-      "valor_ibov": 140.912,
-      "valor_smll": 133.1275,
-      "valor_cdi": 100.0
+      "valor_ibov": 143.0917,
+      "valor_smll": 137.771,
+      "valor_cdi": 119.1414
     },
     {
       "data": "2026-01-30",
       "valor_estrategia": 160.9859,
-      "valor_ibov": 145.5465,
-      "valor_smll": 137.9178,
-      "valor_cdi": 100.0
+      "valor_ibov": 147.7979,
+      "valor_smll": 142.7284,
+      "valor_cdi": 119.5361
     },
     {
       "data": "2026-02-06",
       "valor_estrategia": 168.9103,
-      "valor_ibov": 145.4002,
-      "valor_smll": 137.0331,
-      "valor_cdi": 100.0
+      "valor_ibov": 147.6494,
+      "valor_smll": 141.8128,
+      "valor_cdi": 119.932
     },
     {
       "data": "2026-02-13",
       "valor_estrategia": 166.495,
-      "valor_ibov": 148.8627,
-      "valor_smll": 138.3645,
-      "valor_cdi": 100.0
+      "valor_ibov": 151.1653,
+      "valor_smll": 143.1907,
+      "valor_cdi": 120.3293
     },
     {
       "data": "2026-02-20",
       "valor_estrategia": 167.9593,
-      "valor_ibov": 151.0572,
-      "valor_smll": 142.9175,
-      "valor_cdi": 100.0
+      "valor_ibov": 153.3938,
+      "valor_smll": 147.9024,
+      "valor_cdi": 120.5949
     },
     {
       "data": "2026-02-27",
       "valor_estrategia": 160.2752,
-      "valor_ibov": 151.2599,
-      "valor_smll": 141.6065,
-      "valor_cdi": 100.0
+      "valor_ibov": 153.5996,
+      "valor_smll": 146.5457,
+      "valor_cdi": 120.9943
     },
     {
       "data": "2026-03-06",
       "valor_estrategia": 151.6168,
-      "valor_ibov": 142.042,
-      "valor_smll": 129.6303,
-      "valor_cdi": 100.0
+      "valor_ibov": 144.2391,
+      "valor_smll": 134.1518,
+      "valor_cdi": 121.3951
     },
     {
       "data": "2026-03-13",
       "valor_estrategia": 144.4123,
-      "valor_ibov": 139.8294,
-      "valor_smll": 122.8386,
-      "valor_cdi": 100.0
+      "valor_ibov": 141.9924,
+      "valor_smll": 127.1232,
+      "valor_cdi": 121.7972
     },
     {
       "data": "2026-03-20",
       "valor_estrategia": 145.8425,
-      "valor_ibov": 137.4382,
-      "valor_smll": 118.5632,
-      "valor_cdi": 100.0
+      "valor_ibov": 139.5641,
+      "valor_smll": 122.6987,
+      "valor_cdi": 122.1986
     },
     {
       "data": "2026-03-27",
       "valor_estrategia": 152.7101,
-      "valor_ibov": 138.4186,
-      "valor_smll": 118.4178,
-      "valor_cdi": 100.0
+      "valor_ibov": 140.5598,
+      "valor_smll": 122.5483,
+      "valor_cdi": 122.597
     },
     {
       "data": "2026-04-02",
       "valor_estrategia": 159.0743,
-      "valor_ibov": 142.4477,
-      "valor_smll": 121.6062,
-      "valor_cdi": 100.0
+      "valor_ibov": 144.6512,
+      "valor_smll": 125.8479,
+      "valor_cdi": 122.93
     },
     {
       "data": "2026-04-10",
       "valor_estrategia": 171.6288,
-      "valor_ibov": 149.5499,
-      "valor_smll": 125.3891,
-      "valor_cdi": 100.0
+      "valor_ibov": 151.8632,
+      "valor_smll": 129.7627,
+      "valor_cdi": 123.3308
     },
     {
       "data": "2026-04-17",
       "valor_estrategia": 174.4438,
-      "valor_ibov": 150.0136,
-      "valor_smll": 125.248,
-      "valor_cdi": 100.0
+      "valor_ibov": 152.3341,
+      "valor_smll": 129.6167,
+      "valor_cdi": 123.7329
     },
     {
       "data": "2026-04-24",
       "valor_estrategia": 169.3187,
-      "valor_ibov": 145.384,
-      "valor_smll": 122.0148,
-      "valor_cdi": 100.0
+      "valor_ibov": 147.6329,
+      "valor_smll": 126.2707,
+      "valor_cdi": 124.069
     },
     {
       "data": "2026-04-30",
       "valor_estrategia": 164.4221,
-      "valor_ibov": 142.2998,
-      "valor_smll": 117.1374,
-      "valor_cdi": 100.0
+      "valor_ibov": 144.501,
+      "valor_smll": 121.2232,
+      "valor_cdi": 124.4049
     },
     {
       "data": "2026-05-08",
       "valor_estrategia": 158.1695,
-      "valor_ibov": 141.8053,
-      "valor_smll": 120.8253,
-      "valor_cdi": 100.0
+      "valor_ibov": 143.9988,
+      "valor_smll": 125.0397,
+      "valor_cdi": 124.804
     },
     {
       "data": "2026-05-15",
       "valor_estrategia": 150.6209,
-      "valor_ibov": 137.2126,
-      "valor_smll": 112.9343,
-      "valor_cdi": 100.0
+      "valor_ibov": 139.335,
+      "valor_smll": 116.8735,
+      "valor_cdi": 125.2044
     },
     {
       "data": "2026-05-22",
       "valor_estrategia": 146.2898,
-      "valor_ibov": 135.554,
-      "valor_smll": 112.03,
-      "valor_cdi": 100.0
+      "valor_ibov": 137.6508,
+      "valor_smll": 115.9377,
+      "valor_cdi": 125.6061
     },
     {
       "data": "2026-05-25",
       "valor_estrategia": 148.0104,
-      "valor_ibov": 135.332,
-      "valor_smll": 114.4264,
-      "valor_cdi": 100.0
+      "valor_ibov": 137.4253,
+      "valor_smll": 118.4176,
+      "valor_cdi": 125.7403
     },
     {
       "data": "2026-06-05",
       "valor_estrategia": 140.6168,
-      "valor_ibov": 130.6597,
-      "valor_smll": 109.8375,
-      "valor_cdi": 100.0
+      "valor_ibov": 132.6808,
+      "valor_smll": 113.6687,
+      "valor_cdi": 126.0764
     },
     {
       "data": "2026-06-08",
       "valor_estrategia": 141.6609,
-      "valor_ibov": 129.3848,
-      "valor_smll": 108.0741,
-      "valor_cdi": 100.0
+      "valor_ibov": 131.3861,
+      "valor_smll": 111.8437,
+      "valor_cdi": 126.2111
     },
     {
       "data": "2026-06-15",
       "valor_estrategia": 145.1133,
-      "valor_ibov": 128.5684,
-      "valor_smll": 106.4448,
-      "valor_cdi": 100.0
+      "valor_ibov": 130.5572,
+      "valor_smll": 110.1576,
+      "valor_cdi": 126.3459
     },
     {
       "data": "2026-06-22",
       "valor_estrategia": 145.8206,
-      "valor_ibov": 130.1668,
-      "valor_smll": 108.1136,
-      "valor_cdi": 100.0
+      "valor_ibov": 132.1803,
+      "valor_smll": 111.8846,
+      "valor_cdi": 126.4787
     },
     {
       "data": "2026-06-29",
       "valor_estrategia": 145.3167,
-      "valor_ibov": 131.0863,
-      "valor_smll": 109.2629,
-      "valor_cdi": 100.0
+      "valor_ibov": 133.114,
+      "valor_smll": 113.074,
+      "valor_cdi": 126.6116
     },
     {
       "data": "2026-07-06",
       "valor_estrategia": 143.418,
-      "valor_ibov": 130.8284,
-      "valor_smll": 108.5052,
-      "valor_cdi": 100.0
+      "valor_ibov": 132.8521,
+      "valor_smll": 112.2899,
+      "valor_cdi": 126.7446
     },
     {
       "data": "2026-07-17",
       "valor_estrategia": 136.935,
-      "valor_ibov": 131.5645,
-      "valor_smll": 108.1729,
-      "valor_cdi": 100.0
+      "valor_ibov": 133.5997,
+      "valor_smll": 111.946,
+      "valor_cdi": 127.1447
     },
     {
       "data": "2026-07-24",
       "valor_estrategia": 133.7449,
-      "valor_ibov": 131.7288,
-      "valor_smll": 104.8106,
-      "valor_cdi": 100.0
+      "valor_ibov": 133.7664,
+      "valor_smll": 108.4664,
+      "valor_cdi": 127.5459
     },
     {
       "data": "2026-07-27",
       "valor_estrategia": 133.6879,
-      "valor_ibov": 130.6934,
-      "valor_smll": 105.3239,
-      "valor_cdi": 100.0
+      "valor_ibov": 132.7151,
+      "valor_smll": 108.9976,
+      "valor_cdi": 127.68
     },
     {
       "data": "2026-08-03",
       "valor_estrategia": 133.6763,
-      "valor_ibov": 131.3139,
-      "valor_smll": 106.3245,
-      "valor_cdi": 100.0
+      "valor_ibov": 133.3451,
+      "valor_smll": 110.0331,
+      "valor_cdi": 127.8141
     },
     {
       "data": "2026-08-14",
       "valor_estrategia": 132.4684,
-      "valor_ibov": 124.8718,
-      "valor_smll": 100.5119,
-      "valor_cdi": 100.0
+      "valor_ibov": 126.8034,
+      "valor_smll": 104.0177,
+      "valor_cdi": 128.2108
     },
     {
       "data": "2026-08-21",
       "valor_estrategia": 132.2495,
-      "valor_ibov": 127.8094,
-      "valor_smll": 101.7861,
-      "valor_cdi": 100.0
+      "valor_ibov": 129.7864,
+      "valor_smll": 105.3364,
+      "valor_cdi": 128.6087
     },
     {
       "data": "2026-08-27",
       "valor_estrategia": 133.35,
-      "valor_ibov": 133.2954,
-      "valor_smll": 107.8573,
-      "valor_cdi": 100.0
+      "valor_ibov": 135.3573,
+      "valor_smll": 111.6194,
+      "valor_cdi": 128.9413
     },
     {
       "data": "2026-09-04",
       "valor_estrategia": 135.726,
-      "valor_ibov": 140.9155,
-      "valor_smll": 113.826,
-      "valor_cdi": 100.0
+      "valor_ibov": 143.0953,
+      "valor_smll": 117.7963,
+      "valor_cdi": 129.3415
     },
     {
       "data": "2026-09-11",
       "valor_estrategia": 135.0681,
-      "valor_ibov": 142.4519,
-      "valor_smll": 113.5903,
-      "valor_cdi": 100.0
+      "valor_ibov": 144.6554,
+      "valor_smll": 117.5524,
+      "valor_cdi": 129.6759
     },
     {
       "data": "2026-09-14",
       "valor_estrategia": 133.934,
-      "valor_ibov": 140.3575,
-      "valor_smll": 111.2639,
-      "valor_cdi": 100.0
+      "valor_ibov": 142.5286,
+      "valor_smll": 115.1448,
+      "valor_cdi": 129.8099
     },
     {
       "data": "2026-09-21",
       "valor_estrategia": 136.858,
-      "valor_ibov": 140.8133,
-      "valor_smll": 113.607,
-      "valor_cdi": 100.0
+      "valor_ibov": 142.9915,
+      "valor_smll": 117.5696,
+      "valor_cdi": 129.9418
     },
     {
       "data": "2026-10-02",
       "valor_estrategia": 149.7747,
-      "valor_ibov": 147.0508,
-      "valor_smll": 120.2096,
-      "valor_cdi": 100.0
+      "valor_ibov": 149.3254,
+      "valor_smll": 124.4025,
+      "valor_cdi": 130.3383
     },
     {
       "data": "2026-10-09",
       "valor_estrategia": 211.1062,
-      "valor_ibov": 164.2297,
-      "valor_smll": 148.6931,
-      "valor_cdi": 100.0
+      "valor_ibov": 166.7701,
+      "valor_smll": 153.8796,
+      "valor_cdi": 130.736
     },
     {
       "data": "2026-10-16",
       "valor_estrategia": 186.2463,
-      "valor_ibov": 163.6005,
-      "valor_smll": 144.9423,
-      "valor_cdi": 100.0
+      "valor_ibov": 166.1312,
+      "valor_smll": 149.9979,
+      "valor_cdi": 131.0683
     },
     {
       "data": "2026-10-19",
       "valor_estrategia": 190.9697,
-      "valor_ibov": 164.2051,
-      "valor_smll": 149.3295,
-      "valor_cdi": 100.0
+      "valor_ibov": 166.7451,
+      "valor_smll": 154.5381,
+      "valor_cdi": 131.2015
     },
     {
       "data": "2026-10-26",
       "valor_estrategia": 98.7669,
-      "valor_ibov": 142.0729,
-      "valor_smll": 109.5415,
-      "valor_cdi": 100.0
+      "valor_ibov": 144.2706,
+      "valor_smll": 113.3624,
+      "valor_cdi": 131.3348
     },
     {
       "data": "2026-11-06",
       "valor_estrategia": 100.2061,
-      "valor_ibov": 141.496,
-      "valor_smll": 114.8824,
-      "valor_cdi": 100.0
+      "valor_ibov": 143.6848,
+      "valor_smll": 118.8895,
+      "valor_cdi": 131.6686
     },
     {
       "data": "2026-11-13",
       "valor_estrategia": 103.5722,
-      "valor_ibov": 146.8309,
-      "valor_smll": 121.5763,
-      "valor_cdi": 100.0
+      "valor_ibov": 149.1022,
+      "valor_smll": 125.8169,
+      "valor_cdi": 132.0703
     },
     {
       "data": "2026-11-19",
       "valor_estrategia": 100.6303,
-      "valor_ibov": 142.5903,
-      "valor_smll": 119.7965,
-      "valor_cdi": 100.0
+      "valor_ibov": 144.796,
+      "valor_smll": 123.975,
+      "valor_cdi": 132.4061
     },
     {
       "data": "2026-11-27",
       "valor_estrategia": 111.8238,
-      "valor_ibov": 150.2799,
-      "valor_smll": 133.7984,
-      "valor_cdi": 100.0
+      "valor_ibov": 152.6045,
+      "valor_smll": 138.4653,
+      "valor_cdi": 132.8101
     },
     {
       "data": "2026-12-04",
       "valor_estrategia": 112.2924,
-      "valor_ibov": 144.7422,
-      "valor_smll": 128.0995,
-      "valor_cdi": 100.0
+      "valor_ibov": 146.9811,
+      "valor_smll": 132.5677,
+      "valor_cdi": 133.2153
     },
     {
       "data": "2026-12-11",
       "valor_estrategia": 104.8921,
-      "valor_ibov": 140.054,
-      "valor_smll": 120.9747,
-      "valor_cdi": 100.0
+      "valor_ibov": 142.2205,
+      "valor_smll": 125.1943,
+      "valor_cdi": 133.6217
+    },
+    {
+      "data": "2026-12-18",
+      "valor_estrategia": 104.0099,
+      "valor_ibov": 141.7867,
+      "valor_smll": 126.9956,
+      "valor_cdi": 133.9614
     }
   ]
 }

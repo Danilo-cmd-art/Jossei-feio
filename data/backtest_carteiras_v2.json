@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "n_carteiras": 133,
+    "n_carteiras": 134,
     "versao_formula": "v2"
   },
   "carteiras": [
@@ -5974,6 +5974,51 @@
       ],
       "n_posicoes": 5,
       "retorno_carteira": -0.065902
+    },
+    {
+      "semana": "2026-W51",
+      "data_formacao": "2026-12-14",
+      "data_corte_dados": "2026-12-11",
+      "data_vigencia_fim": "2026-12-18",
+      "tickers": [
+        {
+          "ticker": "FIQE3",
+          "score": 80.0,
+          "preco_entrada": 7.019999980926514,
+          "preco_saida": 7.039999961853027,
+          "retorno_semana": 0.002849
+        },
+        {
+          "ticker": "ALLD3",
+          "score": 75.0,
+          "preco_entrada": 7.269999980926514,
+          "preco_saida": 7.599999904632568,
+          "retorno_semana": 0.045392
+        },
+        {
+          "ticker": "BEEF3",
+          "score": 73.75,
+          "preco_entrada": 3.759999990463257,
+          "preco_saida": 3.9100000858306885,
+          "retorno_semana": 0.039894
+        },
+        {
+          "ticker": "KEPL3",
+          "score": 60.0,
+          "preco_entrada": 8.220000267028809,
+          "preco_saida": 7.130000114440918,
+          "retorno_semana": -0.132603
+        },
+        {
+          "ticker": "MILS3",
+          "score": 53.75,
+          "preco_entrada": 16.56999969482422,
+          "preco_saida": 16.610000610351562,
+          "retorno_semana": 0.002414
+        }
+      ],
+      "n_posicoes": 5,
+      "retorno_carteira": -0.008411
     }
   ]
 }

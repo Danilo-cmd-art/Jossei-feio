@@ -1,27 +1,27 @@
 {
   "metadata": {
-    "data_referencia": "2026-12-14",
-    "data_corte_dados": "2026-12-11",
+    "data_referencia": "2026-12-21",
+    "data_corte_dados": "2026-12-18",
     "total_tickers": 107,
     "universo_versao": "v2-2026-05",
     "versao_formula": "v2"
   },
   "scores": [
     {
-      "ticker": "FIQE3",
-      "score_final": 80.0,
+      "ticker": "ALLD3",
+      "score_final": 75.0,
       "passou_filtro_f1": true,
       "passou_filtro_f2": true,
       "passou_filtros_entrada": true,
       "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.3229549899806,
+      "momentum_bruto": 0.405513235728472,
       "fatores": {
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 7.02,
-            "mma20": 6.5805,
-            "mma50": 6.0346,
+            "preco_atual": 7.6,
+            "mma20": 7.4885,
+            "mma50": 6.6532,
             "preco_acima_mma20": true,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
@@ -30,60 +30,12 @@
         },
         "filtro_f2": {
           "passou": true,
-          "roic_bruto": 8.22
-        },
-        "momentum": {
-          "ret_1m": 0.269439,
-          "ret_3m": 0.376471,
-          "bruto": 0.322955,
-          "normalizado": 87.5,
-          "contribuicao_score": 43.75
-        },
-        "roe": {
-          "bruto": 19.07,
-          "normalizado": 62.5,
-          "contribuicao_score": 18.75,
-          "is_missing": false
-        },
-        "cagr_receita": {
-          "bruto": 32.89,
-          "normalizado": 87.5,
-          "contribuicao_score": 17.5,
-          "is_missing": false,
-          "usando_fallback_5a": true
-        }
-      },
-      "rank": 1
-    },
-    {
-      "ticker": "ALLD3",
-      "score_final": 75.0,
-      "passou_filtro_f1": true,
-      "passou_filtro_f2": true,
-      "passou_filtros_entrada": true,
-      "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.40025368458604493,
-      "fatores": {
-        "filtro_f1": {
-          "passou": true,
-          "detalhe": {
-            "preco_atual": 7.27,
-            "mma20": 7.3675,
-            "mma50": 6.3919,
-            "preco_acima_mma20": false,
-            "preco_acima_mma50": true,
-            "mma20_acima_mma50": true,
-            "pontos": 2
-          }
-        },
-        "filtro_f2": {
-          "passou": true,
           "roic_bruto": 18.12
         },
         "momentum": {
-          "ret_1m": 0.191803,
-          "ret_3m": 0.608704,
-          "bruto": 0.400254,
+          "ret_1m": 0.116006,
+          "ret_3m": 0.695021,
+          "bruto": 0.405513,
           "normalizado": 100.0,
           "contribuicao_score": 50.0
         },
@@ -101,23 +53,71 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 2
+      "rank": 1
     },
     {
-      "ticker": "BEEF3",
+      "ticker": "FIQE3",
       "score_final": 73.75,
       "passou_filtro_f1": true,
       "passou_filtro_f2": true,
       "passou_filtros_entrada": true,
       "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.09694652358612937,
+      "momentum_bruto": 0.2996739213678826,
       "fatores": {
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 3.76,
-            "mma20": 3.736,
-            "mma50": 3.6722,
+            "preco_atual": 7.04,
+            "mma20": 6.944,
+            "mma50": 6.201,
+            "preco_acima_mma20": true,
+            "preco_acima_mma50": true,
+            "mma20_acima_mma50": true,
+            "pontos": 3
+          }
+        },
+        "filtro_f2": {
+          "passou": true,
+          "roic_bruto": 8.22
+        },
+        "momentum": {
+          "ret_1m": 0.224348,
+          "ret_3m": 0.375,
+          "bruto": 0.299674,
+          "normalizado": 75.0,
+          "contribuicao_score": 37.5
+        },
+        "roe": {
+          "bruto": 19.07,
+          "normalizado": 62.5,
+          "contribuicao_score": 18.75,
+          "is_missing": false
+        },
+        "cagr_receita": {
+          "bruto": 32.89,
+          "normalizado": 87.5,
+          "contribuicao_score": 17.5,
+          "is_missing": false,
+          "usando_fallback_5a": true
+        }
+      },
+      "rank": 2
+    },
+    {
+      "ticker": "BEEF3",
+      "score_final": 61.25,
+      "passou_filtro_f1": true,
+      "passou_filtro_f2": true,
+      "passou_filtros_entrada": true,
+      "passou_filtro_tendencia": true,
+      "momentum_bruto": 0.04007756259706485,
+      "fatores": {
+        "filtro_f1": {
+          "passou": true,
+          "detalhe": {
+            "preco_atual": 3.91,
+            "mma20": 3.8285,
+            "mma50": 3.6558,
             "preco_acima_mma20": true,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
@@ -129,11 +129,11 @@
           "roic_bruto": 14.22
         },
         "momentum": {
-          "ret_1m": 0.249169,
-          "ret_3m": -0.055276,
-          "bruto": 0.096947,
-          "normalizado": 62.5,
-          "contribuicao_score": 31.25
+          "ret_1m": 0.053908,
+          "ret_3m": 0.026247,
+          "bruto": 0.040078,
+          "normalizado": 37.5,
+          "contribuicao_score": 18.75
         },
         "roe": {
           "bruto": 56.47,
@@ -152,47 +152,47 @@
       "rank": 3
     },
     {
-      "ticker": "KEPL3",
-      "score_final": 60.0,
+      "ticker": "MGLU3",
+      "score_final": 52.5,
       "passou_filtro_f1": true,
       "passou_filtro_f2": true,
       "passou_filtros_entrada": true,
       "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.21971617076848704,
+      "momentum_bruto": 0.3107448570572615,
       "fatores": {
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 8.22,
-            "mma20": 7.337,
-            "mma50": 7.131,
-            "preco_acima_mma20": true,
+            "preco_atual": 8.95,
+            "mma20": 9.4435,
+            "mma50": 8.8784,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
-            "pontos": 3
+            "pontos": 2
           }
         },
         "filtro_f2": {
           "passou": true,
-          "roic_bruto": 13.03
+          "roic_bruto": 5.81
         },
         "momentum": {
-          "ret_1m": 0.207049,
-          "ret_3m": 0.232384,
-          "bruto": 0.219716,
-          "normalizado": 75.0,
-          "contribuicao_score": 37.5
+          "ret_1m": 0.075721,
+          "ret_3m": 0.545769,
+          "bruto": 0.310745,
+          "normalizado": 87.5,
+          "contribuicao_score": 43.75
         },
         "roe": {
-          "bruto": 18.67,
-          "normalizado": 50.0,
-          "contribuicao_score": 15.0,
+          "bruto": 1.21,
+          "normalizado": 12.5,
+          "contribuicao_score": 3.75,
           "is_missing": false
         },
         "cagr_receita": {
-          "bruto": 17.29,
-          "normalizado": 37.5,
-          "contribuicao_score": 7.5,
+          "bruto": 5.81,
+          "normalizado": 25.0,
+          "contribuicao_score": 5.0,
           "is_missing": false,
           "usando_fallback_5a": true
         }
@@ -200,20 +200,116 @@
       "rank": 4
     },
     {
-      "ticker": "MILS3",
-      "score_final": 53.75,
+      "ticker": "PFRM3",
+      "score_final": 52.5,
       "passou_filtro_f1": true,
       "passou_filtro_f2": true,
       "passou_filtros_entrada": true,
       "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.025701568224604454,
+      "momentum_bruto": 0.13710743875108344,
       "fatores": {
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 16.57,
-            "mma20": 16.439,
-            "mma50": 16.2194,
+            "preco_atual": 8.59,
+            "mma20": 7.8945,
+            "mma50": 7.9204,
+            "preco_acima_mma20": true,
+            "preco_acima_mma50": true,
+            "mma20_acima_mma50": false,
+            "pontos": 2
+          }
+        },
+        "filtro_f2": {
+          "passou": true,
+          "roic_bruto": 13.17
+        },
+        "momentum": {
+          "ret_1m": 0.148396,
+          "ret_3m": 0.125819,
+          "bruto": 0.137107,
+          "normalizado": 62.5,
+          "contribuicao_score": 31.25
+        },
+        "roe": {
+          "bruto": 7.86,
+          "normalizado": 37.5,
+          "contribuicao_score": 11.25,
+          "is_missing": false
+        },
+        "cagr_receita": {
+          "bruto": 15.87,
+          "normalizado": 50.0,
+          "contribuicao_score": 10.0,
+          "is_missing": false,
+          "usando_fallback_5a": true
+        }
+      },
+      "rank": 5
+    },
+    {
+      "ticker": "BLAU3",
+      "score_final": 47.5,
+      "passou_filtro_f1": true,
+      "passou_filtro_f2": true,
+      "passou_filtros_entrada": true,
+      "passou_filtro_tendencia": true,
+      "momentum_bruto": 0.05071718675640996,
+      "fatores": {
+        "filtro_f1": {
+          "passou": true,
+          "detalhe": {
+            "preco_atual": 10.54,
+            "mma20": 10.1145,
+            "mma50": 10.3892,
+            "preco_acima_mma20": true,
+            "preco_acima_mma50": true,
+            "mma20_acima_mma50": false,
+            "pontos": 2
+          }
+        },
+        "filtro_f2": {
+          "passou": true,
+          "roic_bruto": 6.67
+        },
+        "momentum": {
+          "ret_1m": 0.108307,
+          "ret_3m": -0.006873,
+          "bruto": 0.050717,
+          "normalizado": 50.0,
+          "contribuicao_score": 25.0
+        },
+        "roe": {
+          "bruto": 10.63,
+          "normalizado": 50.0,
+          "contribuicao_score": 15.0,
+          "is_missing": false
+        },
+        "cagr_receita": {
+          "bruto": 7.57,
+          "normalizado": 37.5,
+          "contribuicao_score": 7.5,
+          "is_missing": false,
+          "usando_fallback_5a": true
+        }
+      },
+      "rank": 6
+    },
+    {
+      "ticker": "MILS3",
+      "score_final": 47.5,
+      "passou_filtro_f1": true,
+      "passou_filtro_f2": true,
+      "passou_filtros_entrada": true,
+      "passou_filtro_tendencia": true,
+      "momentum_bruto": 0.029949844267011416,
+      "fatores": {
+        "filtro_f1": {
+          "passou": true,
+          "detalhe": {
+            "preco_atual": 16.61,
+            "mma20": 16.4995,
+            "mma50": 16.2782,
             "preco_acima_mma20": true,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
@@ -225,11 +321,11 @@
           "roic_bruto": 16.42
         },
         "momentum": {
-          "ret_1m": 0.007295,
-          "ret_3m": 0.044108,
-          "bruto": 0.025702,
-          "normalizado": 25.0,
-          "contribuicao_score": 12.5
+          "ret_1m": 0.015902,
+          "ret_3m": 0.043998,
+          "bruto": 0.02995,
+          "normalizado": 12.5,
+          "contribuicao_score": 6.25
         },
         "roe": {
           "bruto": 24.19,
@@ -245,23 +341,23 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 5
+      "rank": 7
     },
     {
       "ticker": "DESK3",
-      "score_final": 48.75,
+      "score_final": 40.0,
       "passou_filtro_f1": true,
       "passou_filtro_f2": true,
       "passou_filtros_entrada": true,
       "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.0490986389815552,
+      "momentum_bruto": 0.03324610877734657,
       "fatores": {
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 20.2,
-            "mma20": 20.0335,
-            "mma50": 19.6362,
+            "preco_atual": 20.3,
+            "mma20": 20.146,
+            "mma50": 19.7238,
             "preco_acima_mma20": true,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
@@ -273,118 +369,22 @@
           "roic_bruto": 10.32
         },
         "momentum": {
-          "ret_1m": 0.044467,
-          "ret_3m": 0.05373,
-          "bruto": 0.049099,
-          "normalizado": 50.0,
-          "contribuicao_score": 25.0
+          "ret_1m": 0.0201,
+          "ret_3m": 0.046392,
+          "bruto": 0.033246,
+          "normalizado": 25.0,
+          "contribuicao_score": 12.5
         },
         "roe": {
           "bruto": 4.34,
-          "normalizado": 12.5,
-          "contribuicao_score": 3.75,
+          "normalizado": 25.0,
+          "contribuicao_score": 7.5,
           "is_missing": false
         },
         "cagr_receita": {
           "bruto": 48.79,
           "normalizado": 100.0,
           "contribuicao_score": 20.0,
-          "is_missing": false,
-          "usando_fallback_5a": true
-        }
-      },
-      "rank": 6
-    },
-    {
-      "ticker": "PFRM3",
-      "score_final": 35.0,
-      "passou_filtro_f1": true,
-      "passou_filtro_f2": true,
-      "passou_filtros_entrada": true,
-      "passou_filtro_tendencia": true,
-      "momentum_bruto": 0.04641257376176389,
-      "fatores": {
-        "filtro_f1": {
-          "passou": true,
-          "detalhe": {
-            "preco_atual": 8.14,
-            "mma20": 7.6215,
-            "mma50": 7.8796,
-            "preco_acima_mma20": true,
-            "preco_acima_mma50": true,
-            "mma20_acima_mma50": false,
-            "pontos": 2
-          }
-        },
-        "filtro_f2": {
-          "passou": true,
-          "roic_bruto": 13.17
-        },
-        "momentum": {
-          "ret_1m": 0.058518,
-          "ret_3m": 0.034308,
-          "bruto": 0.046413,
-          "normalizado": 37.5,
-          "contribuicao_score": 18.75
-        },
-        "roe": {
-          "bruto": 7.86,
-          "normalizado": 37.5,
-          "contribuicao_score": 11.25,
-          "is_missing": false
-        },
-        "cagr_receita": {
-          "bruto": 15.87,
-          "normalizado": 25.0,
-          "contribuicao_score": 5.0,
-          "is_missing": false,
-          "usando_fallback_5a": true
-        }
-      },
-      "rank": 7
-    },
-    {
-      "ticker": "SLCE3",
-      "score_final": 23.75,
-      "passou_filtro_f1": true,
-      "passou_filtro_f2": true,
-      "passou_filtros_entrada": true,
-      "passou_filtro_tendencia": true,
-      "momentum_bruto": -0.0075176950307644375,
-      "fatores": {
-        "filtro_f1": {
-          "passou": true,
-          "detalhe": {
-            "preco_atual": 17.58,
-            "mma20": 17.3655,
-            "mma50": 17.241,
-            "preco_acima_mma20": true,
-            "preco_acima_mma50": true,
-            "mma20_acima_mma50": true,
-            "pontos": 3
-          }
-        },
-        "filtro_f2": {
-          "passou": true,
-          "roic_bruto": 11.68
-        },
-        "momentum": {
-          "ret_1m": 0.031085,
-          "ret_3m": -0.04612,
-          "bruto": -0.007518,
-          "normalizado": 12.5,
-          "contribuicao_score": 6.25
-        },
-        "roe": {
-          "bruto": 6.1,
-          "normalizado": 25.0,
-          "contribuicao_score": 7.5,
-          "is_missing": false
-        },
-        "cagr_receita": {
-          "bruto": 20.3,
-          "normalizado": 50.0,
-          "contribuicao_score": 10.0,
           "is_missing": false,
           "usando_fallback_5a": true
         }
@@ -403,9 +403,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 10.83,
-            "mma20": 12.6725,
-            "mma50": 16.24,
+            "preco_atual": 10.5,
+            "mma20": 11.8645,
+            "mma50": 15.4072,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -451,9 +451,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 20.1,
-            "mma20": 20.143,
-            "mma50": 23.8966,
+            "preco_atual": 19.94,
+            "mma20": 20.375,
+            "mma50": 22.9244,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -499,13 +499,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 25.16,
-            "mma20": 26.3935,
-            "mma50": 27.8181,
-            "preco_acima_mma20": false,
+            "preco_atual": 26.52,
+            "mma20": 26.2655,
+            "mma50": 27.5961,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 0
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -547,13 +547,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.95,
-            "mma20": 6.5955,
-            "mma50": 6.6494,
+            "preco_atual": 5.63,
+            "mma20": 6.4905,
+            "mma50": 6.4206,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
-            "mma20_acima_mma50": false,
-            "pontos": 0
+            "mma20_acima_mma50": true,
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -584,54 +584,6 @@
       "rank": 12
     },
     {
-      "ticker": "MGLU3",
-      "score_final": 0.0,
-      "passou_filtro_f1": false,
-      "passou_filtro_f2": true,
-      "passou_filtros_entrada": false,
-      "passou_filtro_tendencia": false,
-      "momentum_bruto": null,
-      "fatores": {
-        "filtro_f1": {
-          "passou": false,
-          "detalhe": {
-            "preco_atual": 8.63,
-            "mma20": 9.2525,
-            "mma50": 8.8344,
-            "preco_acima_mma20": false,
-            "preco_acima_mma50": false,
-            "mma20_acima_mma50": true,
-            "pontos": 1
-          }
-        },
-        "filtro_f2": {
-          "passou": true,
-          "roic_bruto": 5.81
-        },
-        "momentum": {
-          "ret_1m": null,
-          "ret_3m": null,
-          "bruto": null,
-          "normalizado": null,
-          "contribuicao_score": 0.0
-        },
-        "roe": {
-          "bruto": 1.21,
-          "normalizado": null,
-          "contribuicao_score": 0.0,
-          "is_missing": false
-        },
-        "cagr_receita": {
-          "bruto": 5.81,
-          "normalizado": null,
-          "contribuicao_score": 0.0,
-          "is_missing": false,
-          "usando_fallback_5a": true
-        }
-      },
-      "rank": 13
-    },
-    {
       "ticker": "DIRR3",
       "score_final": 0.0,
       "passou_filtro_f1": false,
@@ -643,13 +595,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 8.75,
-            "mma20": 9.2205,
-            "mma50": 9.7636,
-            "preco_acima_mma20": false,
+            "preco_atual": 9.34,
+            "mma20": 9.194,
+            "mma50": 9.6,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 0
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -677,7 +629,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 14
+      "rank": 13
     },
     {
       "ticker": "CEAB3",
@@ -691,9 +643,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 7.4,
-            "mma20": 7.948,
-            "mma50": 9.3444,
+            "preco_atual": 7.84,
+            "mma20": 7.909,
+            "mma50": 9.0126,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -725,7 +677,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 15
+      "rank": 14
     },
     {
       "ticker": "COGN3",
@@ -739,9 +691,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 1.7,
-            "mma20": 1.728,
-            "mma50": 2.0784,
+            "preco_atual": 1.74,
+            "mma20": 1.7735,
+            "mma50": 2.0034,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -773,7 +725,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 16
+      "rank": 15
     },
     {
       "ticker": "VIVA3",
@@ -787,9 +739,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 14.49,
-            "mma20": 15.932,
-            "mma50": 20.2746,
+            "preco_atual": 14.29,
+            "mma20": 15.4715,
+            "mma50": 19.1834,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -821,7 +773,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 17
+      "rank": 16
     },
     {
       "ticker": "TEND3",
@@ -835,13 +787,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 14.86,
-            "mma20": 15.8545,
-            "mma50": 21.0142,
-            "preco_acima_mma20": false,
+            "preco_atual": 15.8,
+            "mma20": 15.793,
+            "mma50": 19.769,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 0
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -869,7 +821,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 18
+      "rank": 17
     },
     {
       "ticker": "JHSF3",
@@ -883,9 +835,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.65,
-            "mma20": 9.9796,
-            "mma50": 10.9145,
+            "preco_atual": 9.49,
+            "mma20": 9.9331,
+            "mma50": 10.6667,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -917,7 +869,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 19
+      "rank": 18
     },
     {
       "ticker": "PLPL3",
@@ -931,9 +883,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.27,
-            "mma20": 4.436,
-            "mma50": 5.688,
+            "preco_atual": 4.28,
+            "mma20": 4.3785,
+            "mma50": 5.3686,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -965,7 +917,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 20
+      "rank": 19
     },
     {
       "ticker": "CSNA3",
@@ -979,9 +931,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.83,
-            "mma20": 3.4845,
-            "mma50": 4.591,
+            "preco_atual": 2.77,
+            "mma20": 3.24,
+            "mma50": 4.2448,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1013,7 +965,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 21
+      "rank": 20
     },
     {
       "ticker": "BRKM5",
@@ -1027,9 +979,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 1.71,
-            "mma20": 2.2255,
-            "mma50": 3.1302,
+            "preco_atual": 1.75,
+            "mma20": 1.9575,
+            "mma50": 2.8894,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1061,7 +1013,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 22
+      "rank": 21
     },
     {
       "ticker": "ORVR3",
@@ -1075,12 +1027,12 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 18.02,
-            "mma20": 18.825,
-            "mma50": 18.8218,
-            "preco_acima_mma20": false,
+            "preco_atual": 18.79,
+            "mma20": 18.7545,
+            "mma50": 18.8022,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
-            "mma20_acima_mma50": true,
+            "mma20_acima_mma50": false,
             "pontos": 1
           }
         },
@@ -1109,7 +1061,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 23
+      "rank": 22
     },
     {
       "ticker": "GGPS3",
@@ -1123,9 +1075,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 10.31,
-            "mma20": 10.8775,
-            "mma50": 12.468,
+            "preco_atual": 10.28,
+            "mma20": 10.8045,
+            "mma50": 12.1174,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1157,7 +1109,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 24
+      "rank": 23
     },
     {
       "ticker": "IGTI11",
@@ -1171,9 +1123,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 22.8,
-            "mma20": 23.087,
-            "mma50": 25.7712,
+            "preco_atual": 22.74,
+            "mma20": 23.2455,
+            "mma50": 25.1514,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1205,7 +1157,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 25
+      "rank": 24
     },
     {
       "ticker": "MOVI3",
@@ -1219,9 +1171,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.43,
-            "mma20": 6.1935,
-            "mma50": 9.5262,
+            "preco_atual": 5.95,
+            "mma20": 6.182,
+            "mma50": 8.9326,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1253,7 +1205,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 26
+      "rank": 25
     },
     {
       "ticker": "BRAP4",
@@ -1267,9 +1219,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 15.75,
-            "mma20": 16.534,
-            "mma50": 17.8816,
+            "preco_atual": 14.93,
+            "mma20": 15.9725,
+            "mma50": 17.3931,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1301,7 +1253,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 27
+      "rank": 26
     },
     {
       "ticker": "AZZA3",
@@ -1315,9 +1267,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 13.92,
-            "mma20": 15.1195,
-            "mma50": 17.9938,
+            "preco_atual": 13.9,
+            "mma20": 14.7285,
+            "mma50": 17.3838,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1349,7 +1301,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 28
+      "rank": 27
     },
     {
       "ticker": "VAMO3",
@@ -1363,9 +1315,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.75,
-            "mma20": 2.8565,
-            "mma50": 3.8132,
+            "preco_atual": 2.66,
+            "mma20": 2.867,
+            "mma50": 3.5728,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1397,7 +1349,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 29
+      "rank": 28
     },
     {
       "ticker": "POMO4",
@@ -1411,9 +1363,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.11,
-            "mma20": 3.478,
-            "mma50": 3.9526,
+            "preco_atual": 3.04,
+            "mma20": 3.2975,
+            "mma50": 3.8152,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1445,7 +1397,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 30
+      "rank": 29
     },
     {
       "ticker": "MRVE3",
@@ -1459,13 +1411,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.17,
-            "mma20": 5.1475,
-            "mma50": 5.6006,
-            "preco_acima_mma20": true,
+            "preco_atual": 4.77,
+            "mma20": 5.1835,
+            "mma50": 5.5198,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -1493,6 +1445,54 @@
           "usando_fallback_5a": true
         }
       },
+      "rank": 30
+    },
+    {
+      "ticker": "SLCE3",
+      "score_final": 0.0,
+      "passou_filtro_f1": false,
+      "passou_filtro_f2": true,
+      "passou_filtros_entrada": false,
+      "passou_filtro_tendencia": false,
+      "momentum_bruto": null,
+      "fatores": {
+        "filtro_f1": {
+          "passou": false,
+          "detalhe": {
+            "preco_atual": 17.22,
+            "mma20": 17.2395,
+            "mma50": 17.2852,
+            "preco_acima_mma20": false,
+            "preco_acima_mma50": false,
+            "mma20_acima_mma50": false,
+            "pontos": 0
+          }
+        },
+        "filtro_f2": {
+          "passou": true,
+          "roic_bruto": 11.68
+        },
+        "momentum": {
+          "ret_1m": null,
+          "ret_3m": null,
+          "bruto": null,
+          "normalizado": null,
+          "contribuicao_score": 0.0
+        },
+        "roe": {
+          "bruto": 6.1,
+          "normalizado": null,
+          "contribuicao_score": 0.0,
+          "is_missing": false
+        },
+        "cagr_receita": {
+          "bruto": 20.3,
+          "normalizado": null,
+          "contribuicao_score": 0.0,
+          "is_missing": false,
+          "usando_fallback_5a": true
+        }
+      },
       "rank": 31
     },
     {
@@ -1507,13 +1507,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 10.45,
-            "mma20": 10.3095,
-            "mma50": 10.9948,
-            "preco_acima_mma20": true,
+            "preco_atual": 9.81,
+            "mma20": 10.4081,
+            "mma50": 10.8166,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -1555,13 +1555,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 15.18,
-            "mma20": 16.615,
-            "mma50": 18.6762,
-            "preco_acima_mma20": false,
+            "preco_atual": 16.07,
+            "mma20": 16.036,
+            "mma50": 18.3498,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 0
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -1603,9 +1603,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 0.67,
-            "mma20": 0.773,
-            "mma50": 1.0626,
+            "preco_atual": 0.61,
+            "mma20": 0.733,
+            "mma50": 0.9734,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1651,9 +1651,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 6.58,
-            "mma20": 6.7665,
-            "mma50": 8.3664,
+            "preco_atual": 6.7,
+            "mma20": 6.9455,
+            "mma50": 7.9578,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1699,9 +1699,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 17.85,
-            "mma20": 18.14,
-            "mma50": 21.7632,
+            "preco_atual": 16.16,
+            "mma20": 17.992,
+            "mma50": 20.7242,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1747,9 +1747,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 60.79,
-            "mma20": 62.044,
-            "mma50": 62.7944,
+            "preco_atual": 62.09,
+            "mma20": 62.607,
+            "mma50": 62.6774,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1795,9 +1795,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 21.34,
-            "mma20": 22.1914,
-            "mma50": 23.1014,
+            "preco_atual": 21.83,
+            "mma20": 22.3674,
+            "mma50": 22.8888,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1843,13 +1843,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 16.19,
-            "mma20": 16.075,
-            "mma50": 16.3364,
-            "preco_acima_mma20": true,
+            "preco_atual": 15.9,
+            "mma20": 16.11,
+            "mma50": 16.3308,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -1891,9 +1891,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.78,
-            "mma20": 6.2545,
-            "mma50": 8.8196,
+            "preco_atual": 5.26,
+            "mma20": 6.196,
+            "mma50": 8.2162,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1939,9 +1939,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.77,
-            "mma20": 9.907,
-            "mma50": 12.5079,
+            "preco_atual": 9.33,
+            "mma20": 9.941,
+            "mma50": 11.9277,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -1987,13 +1987,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.81,
-            "mma20": 2.7305,
-            "mma50": 3.2976,
-            "preco_acima_mma20": true,
+            "preco_atual": 2.8,
+            "mma20": 2.808,
+            "mma50": 3.2272,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -2035,13 +2035,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.1,
-            "mma20": 4.242,
-            "mma50": 4.4624,
-            "preco_acima_mma20": false,
+            "preco_atual": 4.27,
+            "mma20": 4.2375,
+            "mma50": 4.3646,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 0
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -2083,9 +2083,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.15,
-            "mma20": 10.1295,
-            "mma50": 10.9042,
+            "preco_atual": 9.44,
+            "mma20": 9.862,
+            "mma50": 10.7098,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2131,9 +2131,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 10.77,
-            "mma20": 12.4575,
-            "mma50": 14.0278,
+            "preco_atual": 10.67,
+            "mma20": 11.7825,
+            "mma50": 13.5782,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2179,9 +2179,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.71,
-            "mma20": 4.2635,
-            "mma50": 6.5312,
+            "preco_atual": 3.84,
+            "mma20": 4.1365,
+            "mma50": 6.0166,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2227,9 +2227,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.57,
-            "mma20": 2.5965,
-            "mma50": 3.3766,
+            "preco_atual": 2.65,
+            "mma20": 2.675,
+            "mma50": 3.2434,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2275,9 +2275,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 11.7688,
-            "mma20": 12.5103,
-            "mma50": 14.3339,
+            "preco_atual": 11.35,
+            "mma20": 12.1157,
+            "mma50": 13.6855,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2323,9 +2323,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 22.9,
-            "mma20": 23.791,
-            "mma50": 25.2122,
+            "preco_atual": 22.93,
+            "mma20": 23.676,
+            "mma50": 24.8144,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2371,9 +2371,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.15,
-            "mma20": 10.6425,
-            "mma50": 12.555,
+            "preco_atual": 8.66,
+            "mma20": 10.0125,
+            "mma50": 12.0186,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2419,9 +2419,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 10.76,
-            "mma20": 11.3115,
-            "mma50": 11.546,
+            "preco_atual": 10.98,
+            "mma20": 11.183,
+            "mma50": 11.5436,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2467,13 +2467,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 10.43,
-            "mma20": 10.8245,
-            "mma50": 12.2264,
-            "preco_acima_mma20": false,
+            "preco_atual": 11.09,
+            "mma20": 10.717,
+            "mma50": 11.9841,
+            "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 0
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -2515,9 +2515,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.1,
-            "mma20": 5.465,
-            "mma50": 5.7984,
+            "preco_atual": 5.22,
+            "mma20": 5.3295,
+            "mma50": 5.6732,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2563,9 +2563,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.15,
-            "mma20": 5.8665,
-            "mma50": 7.2684,
+            "preco_atual": 5.21,
+            "mma20": 5.6515,
+            "mma50": 6.9992,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2611,9 +2611,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.6,
-            "mma20": 3.768,
-            "mma50": 3.9683,
+            "preco_atual": 3.49,
+            "mma20": 3.703,
+            "mma50": 3.9121,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2659,13 +2659,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 26.46,
-            "mma20": 26.1772,
-            "mma50": 27.6873,
-            "preco_acima_mma20": true,
+            "preco_atual": 25.57,
+            "mma20": 26.432,
+            "mma50": 27.3749,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -2707,9 +2707,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.59,
-            "mma20": 4.9295,
-            "mma50": 5.686,
+            "preco_atual": 4.3,
+            "mma20": 4.84,
+            "mma50": 5.4988,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2755,9 +2755,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.21,
-            "mma20": 3.274,
-            "mma50": 3.8808,
+            "preco_atual": 3.02,
+            "mma20": 3.2565,
+            "mma50": 3.7664,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2803,9 +2803,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.83,
-            "mma20": 3.9935,
-            "mma50": 4.9624,
+            "preco_atual": 3.61,
+            "mma20": 3.945,
+            "mma50": 4.767,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2851,13 +2851,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 31.72,
-            "mma20": 31.4417,
-            "mma50": 33.168,
-            "preco_acima_mma20": true,
+            "preco_atual": 30.85,
+            "mma20": 31.4919,
+            "mma50": 32.7692,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -2899,9 +2899,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.05,
-            "mma20": 9.644,
-            "mma50": 11.4086,
+            "preco_atual": 8.87,
+            "mma20": 9.4595,
+            "mma50": 10.909,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2947,9 +2947,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 43.85,
-            "mma20": 48.9745,
-            "mma50": 53.2954,
+            "preco_atual": 41.76,
+            "mma20": 47.3005,
+            "mma50": 51.8372,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -2995,9 +2995,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 13.64,
-            "mma20": 14.1641,
-            "mma50": 15.2631,
+            "preco_atual": 13.58,
+            "mma20": 14.046,
+            "mma50": 15.0075,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3043,9 +3043,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 11.38,
-            "mma20": 11.6175,
-            "mma50": 13.2232,
+            "preco_atual": 11.6,
+            "mma20": 11.7065,
+            "mma50": 12.8694,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3091,9 +3091,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 15.35,
-            "mma20": 15.8934,
-            "mma50": 17.0553,
+            "preco_atual": 15.39,
+            "mma20": 15.549,
+            "mma50": 16.8767,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3139,9 +3139,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.69,
-            "mma20": 4.0195,
-            "mma50": 4.7728,
+            "preco_atual": 3.7,
+            "mma20": 3.9305,
+            "mma50": 4.5802,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3187,9 +3187,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 11.09,
-            "mma20": 12.4845,
-            "mma50": 15.3829,
+            "preco_atual": 10.74,
+            "mma20": 11.9465,
+            "mma50": 14.5083,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3235,9 +3235,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.89,
-            "mma20": 10.349,
-            "mma50": 10.177,
+            "preco_atual": 10.17,
+            "mma20": 10.283,
+            "mma50": 10.247,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": true,
@@ -3283,9 +3283,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 11.66,
-            "mma20": 11.678,
-            "mma50": 12.5208,
+            "preco_atual": 11.62,
+            "mma20": 11.891,
+            "mma50": 12.351,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3331,9 +3331,9 @@
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 20.87,
-            "mma20": 20.948,
-            "mma50": 19.1318,
+            "preco_atual": 20.59,
+            "mma20": 21.0715,
+            "mma50": 19.4956,
             "preco_acima_mma20": false,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
@@ -3379,13 +3379,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.34,
-            "mma20": 3.463,
-            "mma50": 3.5056,
+            "preco_atual": 3.29,
+            "mma20": 3.494,
+            "mma50": 3.4768,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
-            "mma20_acima_mma50": false,
-            "pontos": 0
+            "mma20_acima_mma50": true,
+            "pontos": 1
           }
         },
         "filtro_f2": {
@@ -3427,13 +3427,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 8.72,
-            "mma20": 8.366,
-            "mma50": 10.2758,
-            "preco_acima_mma20": true,
+            "preco_atual": 8.3,
+            "mma20": 8.4625,
+            "mma50": 9.9162,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -3475,9 +3475,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 31.66,
-            "mma20": 33.1925,
-            "mma50": 38.2948,
+            "preco_atual": 29.9,
+            "mma20": 32.373,
+            "mma50": 37.3208,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3523,9 +3523,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 19.07,
-            "mma20": 20.3533,
-            "mma50": 23.3593,
+            "preco_atual": 19.29,
+            "mma20": 20.021,
+            "mma50": 22.6591,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3571,9 +3571,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.57,
-            "mma20": 4.959,
-            "mma50": 5.7384,
+            "preco_atual": 4.81,
+            "mma20": 4.8495,
+            "mma50": 5.5412,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3619,9 +3619,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 15.32,
-            "mma20": 15.5115,
-            "mma50": 16.4515,
+            "preco_atual": 15.17,
+            "mma20": 15.5255,
+            "mma50": 16.1849,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3656,6 +3656,54 @@
       "rank": 76
     },
     {
+      "ticker": "KEPL3",
+      "score_final": 0.0,
+      "passou_filtro_f1": false,
+      "passou_filtro_f2": true,
+      "passou_filtros_entrada": false,
+      "passou_filtro_tendencia": false,
+      "momentum_bruto": null,
+      "fatores": {
+        "filtro_f1": {
+          "passou": false,
+          "detalhe": {
+            "preco_atual": 7.13,
+            "mma20": 7.5295,
+            "mma50": 7.2066,
+            "preco_acima_mma20": false,
+            "preco_acima_mma50": false,
+            "mma20_acima_mma50": true,
+            "pontos": 1
+          }
+        },
+        "filtro_f2": {
+          "passou": true,
+          "roic_bruto": 13.03
+        },
+        "momentum": {
+          "ret_1m": null,
+          "ret_3m": null,
+          "bruto": null,
+          "normalizado": null,
+          "contribuicao_score": 0.0
+        },
+        "roe": {
+          "bruto": 18.67,
+          "normalizado": null,
+          "contribuicao_score": 0.0,
+          "is_missing": false
+        },
+        "cagr_receita": {
+          "bruto": 17.29,
+          "normalizado": null,
+          "contribuicao_score": 0.0,
+          "is_missing": false,
+          "usando_fallback_5a": true
+        }
+      },
+      "rank": 77
+    },
+    {
       "ticker": "QUAL3",
       "score_final": 0.0,
       "passou_filtro_f1": false,
@@ -3667,9 +3715,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 1.64,
-            "mma20": 1.8115,
-            "mma50": 1.783,
+            "preco_atual": 1.73,
+            "mma20": 1.8075,
+            "mma50": 1.7792,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": true,
@@ -3701,7 +3749,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 77
+      "rank": 78
     },
     {
       "ticker": "RANI3",
@@ -3715,9 +3763,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 7.34,
-            "mma20": 7.872,
-            "mma50": 7.9714,
+            "preco_atual": 7.15,
+            "mma20": 7.639,
+            "mma50": 7.9034,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3749,7 +3797,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 78
+      "rank": 79
     },
     {
       "ticker": "ARML3",
@@ -3763,9 +3811,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.35,
-            "mma20": 4.484,
-            "mma50": 4.6314,
+            "preco_atual": 4.14,
+            "mma20": 4.51,
+            "mma50": 4.5756,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3797,7 +3845,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 79
+      "rank": 80
     },
     {
       "ticker": "CAML3",
@@ -3811,9 +3859,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.19,
-            "mma20": 4.982,
-            "mma50": 5.3144,
+            "preco_atual": 5.25,
+            "mma20": 5.1285,
+            "mma50": 5.2532,
             "preco_acima_mma20": true,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3845,7 +3893,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 80
+      "rank": 81
     },
     {
       "ticker": "EVEN3",
@@ -3859,9 +3907,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.79,
-            "mma20": 3.325,
-            "mma50": 4.1312,
+            "preco_atual": 2.75,
+            "mma20": 3.1025,
+            "mma50": 3.9046,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3893,7 +3941,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 81
+      "rank": 82
     },
     {
       "ticker": "RAIZ4",
@@ -3907,13 +3955,13 @@
         "filtro_f1": {
           "passou": true,
           "detalhe": {
-            "preco_atual": 17.5,
-            "mma20": 16.793,
-            "mma50": 9.4972,
-            "preco_acima_mma20": true,
+            "preco_atual": 13.8,
+            "mma20": 15.8705,
+            "mma50": 10.8824,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": true,
             "mma20_acima_mma50": true,
-            "pontos": 3
+            "pontos": 2
           }
         },
         "filtro_f2": {
@@ -3941,7 +3989,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 82
+      "rank": 83
     },
     {
       "ticker": "FRAS3",
@@ -3955,9 +4003,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 19.63,
-            "mma20": 20.2435,
-            "mma50": 22.7682,
+            "preco_atual": 19.52,
+            "mma20": 19.9401,
+            "mma50": 22.3511,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -3989,7 +4037,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 83
+      "rank": 84
     },
     {
       "ticker": "DASA3",
@@ -4003,9 +4051,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.99,
-            "mma20": 3.462,
-            "mma50": 3.8404,
+            "preco_atual": 2.94,
+            "mma20": 3.3365,
+            "mma50": 3.723,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4037,7 +4085,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 84
+      "rank": 85
     },
     {
       "ticker": "AGRO3",
@@ -4051,9 +4099,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 15.22,
-            "mma20": 16.619,
-            "mma50": 17.4592,
+            "preco_atual": 15.68,
+            "mma20": 16.163,
+            "mma50": 17.235,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4085,7 +4133,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 85
+      "rank": 86
     },
     {
       "ticker": "SOJA3",
@@ -4099,9 +4147,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.2,
-            "mma20": 4.8965,
-            "mma50": 6.3064,
+            "preco_atual": 4.05,
+            "mma20": 4.6055,
+            "mma50": 5.951,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4133,7 +4181,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 86
+      "rank": 87
     },
     {
       "ticker": "BRBI11",
@@ -4147,9 +4195,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 9.2,
-            "mma20": 10.293,
-            "mma50": 12.7858,
+            "preco_atual": 9.02,
+            "mma20": 10.0265,
+            "mma50": 12.1413,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4181,7 +4229,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 87
+      "rank": 88
     },
     {
       "ticker": "FESA4",
@@ -4195,9 +4243,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.61,
-            "mma20": 5.0115,
-            "mma50": 5.4728,
+            "preco_atual": 4.5,
+            "mma20": 4.794,
+            "mma50": 5.3608,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4229,7 +4277,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 88
+      "rank": 89
     },
     {
       "ticker": "JSLG3",
@@ -4243,9 +4291,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.99,
-            "mma20": 6.2695,
-            "mma50": 7.6368,
+            "preco_atual": 5.75,
+            "mma20": 6.2385,
+            "mma50": 7.34,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4277,7 +4325,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 89
+      "rank": 90
     },
     {
       "ticker": "POSI3",
@@ -4291,9 +4339,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.25,
-            "mma20": 3.323,
-            "mma50": 3.6844,
+            "preco_atual": 3.3,
+            "mma20": 3.3485,
+            "mma50": 3.632,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4325,7 +4373,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 90
+      "rank": 91
     },
     {
       "ticker": "WIZC3",
@@ -4339,13 +4387,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 6.45,
-            "mma20": 6.426,
-            "mma50": 6.9488,
-            "preco_acima_mma20": true,
+            "preco_atual": 6.28,
+            "mma20": 6.434,
+            "mma50": 6.7608,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -4373,7 +4421,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 91
+      "rank": 92
     },
     {
       "ticker": "OPCT3",
@@ -4387,9 +4435,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 8.27,
-            "mma20": 8.776,
-            "mma50": 9.2204,
+            "preco_atual": 8.12,
+            "mma20": 8.549,
+            "mma50": 9.1576,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4421,7 +4469,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 92
+      "rank": 93
     },
     {
       "ticker": "CSED3",
@@ -4435,9 +4483,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.38,
-            "mma20": 3.594,
-            "mma50": 4.805,
+            "preco_atual": 3.2,
+            "mma20": 3.5285,
+            "mma50": 4.5646,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4469,7 +4517,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 93
+      "rank": 94
     },
     {
       "ticker": "CSUD3",
@@ -4483,9 +4531,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 13.77,
-            "mma20": 14.1725,
-            "mma50": 14.9902,
+            "preco_atual": 13.45,
+            "mma20": 14.024,
+            "mma50": 14.7974,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4517,7 +4565,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 94
+      "rank": 95
     },
     {
       "ticker": "EUCA4",
@@ -4531,9 +4579,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 17.92,
-            "mma20": 18.761,
-            "mma50": 20.8558,
+            "preco_atual": 18.5,
+            "mma20": 18.607,
+            "mma50": 20.3678,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4565,7 +4613,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 95
+      "rank": 96
     },
     {
       "ticker": "SHUL4",
@@ -4579,9 +4627,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 3.99,
-            "mma20": 4.1205,
-            "mma50": 4.4466,
+            "preco_atual": 3.94,
+            "mma20": 4.0635,
+            "mma50": 4.3728,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4613,7 +4661,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 96
+      "rank": 97
     },
     {
       "ticker": "MLAS3",
@@ -4628,8 +4676,8 @@
           "passou": false,
           "detalhe": {
             "preco_atual": 2.12,
-            "mma20": 2.252,
-            "mma50": 2.1894,
+            "mma20": 2.2475,
+            "mma50": 2.205,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": true,
@@ -4661,7 +4709,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 97
+      "rank": 98
     },
     {
       "ticker": "JALL3",
@@ -4675,9 +4723,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.12,
-            "mma20": 2.2615,
-            "mma50": 2.4488,
+            "preco_atual": 2.02,
+            "mma20": 2.1735,
+            "mma50": 2.3948,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4709,7 +4757,7 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 98
+      "rank": 99
     },
     {
       "ticker": "TRIS3",
@@ -4723,13 +4771,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.74,
-            "mma20": 4.7085,
-            "mma50": 5.1486,
-            "preco_acima_mma20": true,
+            "preco_atual": 4.63,
+            "mma20": 4.761,
+            "mma50": 5.0644,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -4757,54 +4805,6 @@
           "usando_fallback_5a": true
         }
       },
-      "rank": 99
-    },
-    {
-      "ticker": "BLAU3",
-      "score_final": 0.0,
-      "passou_filtro_f1": false,
-      "passou_filtro_f2": true,
-      "passou_filtros_entrada": false,
-      "passou_filtro_tendencia": false,
-      "momentum_bruto": null,
-      "fatores": {
-        "filtro_f1": {
-          "passou": false,
-          "detalhe": {
-            "preco_atual": 10.28,
-            "mma20": 9.791,
-            "mma50": 10.424,
-            "preco_acima_mma20": true,
-            "preco_acima_mma50": false,
-            "mma20_acima_mma50": false,
-            "pontos": 1
-          }
-        },
-        "filtro_f2": {
-          "passou": true,
-          "roic_bruto": 6.67
-        },
-        "momentum": {
-          "ret_1m": null,
-          "ret_3m": null,
-          "bruto": null,
-          "normalizado": null,
-          "contribuicao_score": 0.0
-        },
-        "roe": {
-          "bruto": 10.63,
-          "normalizado": null,
-          "contribuicao_score": 0.0,
-          "is_missing": false
-        },
-        "cagr_receita": {
-          "bruto": 7.57,
-          "normalizado": null,
-          "contribuicao_score": 0.0,
-          "is_missing": false,
-          "usando_fallback_5a": true
-        }
-      },
       "rank": 100
     },
     {
@@ -4819,13 +4819,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.19,
-            "mma20": 2.142,
-            "mma50": 2.5848,
-            "preco_acima_mma20": true,
+            "preco_atual": 2.1,
+            "mma20": 2.1645,
+            "mma50": 2.4844,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -4867,9 +4867,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 5.48,
-            "mma20": 5.637,
-            "mma50": 6.1618,
+            "preco_atual": 5.38,
+            "mma20": 5.5765,
+            "mma50": 6.0716,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4915,9 +4915,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 50.82,
-            "mma20": 55.6965,
-            "mma50": 62.4014,
+            "preco_atual": 51.5,
+            "mma20": 54.4715,
+            "mma50": 61.2176,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -4963,13 +4963,13 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.83,
-            "mma20": 2.7755,
-            "mma50": 3.1484,
-            "preco_acima_mma20": true,
+            "preco_atual": 2.58,
+            "mma20": 2.754,
+            "mma50": 3.0458,
+            "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
-            "pontos": 1
+            "pontos": 0
           }
         },
         "filtro_f2": {
@@ -5011,9 +5011,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.49,
-            "mma20": 2.579,
-            "mma50": 2.773,
+            "preco_atual": 2.4,
+            "mma20": 2.5505,
+            "mma50": 2.714,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -5059,9 +5059,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 2.55,
-            "mma20": 2.6465,
-            "mma50": 2.9524,
+            "preco_atual": 2.65,
+            "mma20": 2.6685,
+            "mma50": 2.8938,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
@@ -5107,9 +5107,9 @@
         "filtro_f1": {
           "passou": false,
           "detalhe": {
-            "preco_atual": 4.45,
-            "mma20": 4.7245,
-            "mma50": 6.1828,
+            "preco_atual": 4.43,
+            "mma20": 4.659,
+            "mma50": 5.7978,
             "preco_acima_mma20": false,
             "preco_acima_mma50": false,
             "mma20_acima_mma50": false,
