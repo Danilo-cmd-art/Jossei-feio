@@ -10,7 +10,7 @@
     "versao_formula": "v3c",
     "stop_loss_pct": -0.05,
     "redistribuicao": "positivas_cap_2x",
-    "ultima_atualizacao": "2026-12-23T19:46:19",
+    "ultima_atualizacao": "2026-12-23T20:17:13",
     "modo_atualizacao": "intraday"
   },
   "tickers": [
@@ -43,8 +43,8 @@
       "rank_na_formacao": 3,
       "score_na_formacao": 61.25,
       "preco_entrada": 3.9100000858306885,
-      "preco_atual": 3.8399999141693115,
-      "retorno_acumulado": -0.017903,
+      "preco_atual": 3.799999952316284,
+      "retorno_acumulado": -0.028133,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -55,8 +55,8 @@
       "rank_na_formacao": 4,
       "score_na_formacao": 52.5,
       "preco_entrada": 8.949999809265137,
-      "preco_atual": 8.829999923706055,
-      "retorno_acumulado": -0.013408,
+      "preco_atual": 8.890000343322754,
+      "retorno_acumulado": -0.006704,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -67,8 +67,8 @@
       "rank_na_formacao": 5,
       "score_na_formacao": 52.5,
       "preco_entrada": 8.59000015258789,
-      "preco_atual": 7.880000114440918,
-      "retorno_acumulado": -0.082654,
+      "preco_atual": 7.840000152587891,
+      "retorno_acumulado": -0.087311,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -95,21 +95,21 @@
       "benchmarks": {
         "ibov": 0.014312896149697663,
         "smll": -0.005834441300556548,
-        "cdi": 0.001524413957286752
+        "cdi": 0.0010160179420943827
       }
     },
     {
       "data": "2026-12-23",
-      "retorno_dia": 0.009028,
-      "retorno_acumulado": -0.019773,
+      "retorno_dia": 0.007343,
+      "retorno_acumulado": -0.021409,
       "modo": "intraday",
       "benchmarks": {
-        "ibov": 0.008638884933283242,
-        "smll": -0.0032190656114090554,
-        "cdi": 0.001524413957286752
+        "ibov": 0.008833077818040769,
+        "smll": -0.0027160674229392834,
+        "cdi": 0.0010160179420943827
       }
     }
   ],
-  "retorno_acumulado_total": -0.019773,
+  "retorno_acumulado_total": -0.021409,
   "stops_semana": []
 }
