@@ -10,7 +10,7 @@
     "versao_formula": "v3c",
     "stop_loss_pct": -0.05,
     "redistribuicao": "positivas_cap_2x",
-    "ultima_atualizacao": "2026-12-23T01:00:21",
+    "ultima_atualizacao": "2026-12-23T19:27:17",
     "modo_atualizacao": "intraday"
   },
   "tickers": [
@@ -19,8 +19,8 @@
       "rank_na_formacao": 1,
       "score_na_formacao": 75.0,
       "preco_entrada": 7.599999904632568,
-      "preco_atual": 7.619999885559082,
-      "retorno_acumulado": 0.002632,
+      "preco_atual": 7.679999828338623,
+      "retorno_acumulado": 0.010526,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -31,8 +31,8 @@
       "rank_na_formacao": 2,
       "score_na_formacao": 73.75,
       "preco_entrada": 7.039999961853027,
-      "preco_atual": 7.050000190734863,
-      "retorno_acumulado": 0.00142,
+      "preco_atual": 7.099999904632568,
+      "retorno_acumulado": 0.008523,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -43,8 +43,8 @@
       "rank_na_formacao": 3,
       "score_na_formacao": 61.25,
       "preco_entrada": 3.9100000858306885,
-      "preco_atual": 3.7699999809265137,
-      "retorno_acumulado": -0.035806,
+      "preco_atual": 3.8299999237060547,
+      "retorno_acumulado": -0.02046,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -55,8 +55,8 @@
       "rank_na_formacao": 4,
       "score_na_formacao": 52.5,
       "preco_entrada": 8.949999809265137,
-      "preco_atual": 8.779999732971191,
-      "retorno_acumulado": -0.018994,
+      "preco_atual": 8.880000114440918,
+      "retorno_acumulado": -0.007821,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -67,8 +67,8 @@
       "rank_na_formacao": 5,
       "score_na_formacao": 52.5,
       "preco_entrada": 8.59000015258789,
-      "preco_atual": 7.800000190734863,
-      "retorno_acumulado": -0.091967,
+      "preco_atual": 7.889999866485596,
+      "retorno_acumulado": -0.08149,
       "is_stale": false,
       "peso": 0.2,
       "v3c_ativo": true,
@@ -83,7 +83,7 @@
       "modo": "intraday",
       "benchmarks": {
         "ibov": 0.014312896149697663,
-        "smll": 0.0,
+        "smll": -0.0012815172033976419,
         "cdi": 0.0010160179420943827
       }
     },
@@ -94,22 +94,22 @@
       "modo": "intraday",
       "benchmarks": {
         "ibov": 0.0055680620023510485,
-        "smll": -0.005834441300556548,
+        "smll": -0.007108481567055347,
         "cdi": 0.0010160179420943827
       }
     },
     {
       "data": "2026-12-23",
-      "retorno_dia": -0.0,
-      "retorno_acumulado": -0.028543,
+      "retorno_dia": 0.010704,
+      "retorno_acumulado": -0.018145,
       "modo": "intraday",
       "benchmarks": {
-        "ibov": 0.0055680620023510485,
-        "smll": -0.005834441300556548,
+        "ibov": 0.0017399349232891659,
+        "smll": -0.0014824892978111404,
         "cdi": 0.0010160179420943827
       }
     }
   ],
-  "retorno_acumulado_total": -0.028543,
+  "retorno_acumulado_total": -0.018145,
   "stops_semana": []
 }
