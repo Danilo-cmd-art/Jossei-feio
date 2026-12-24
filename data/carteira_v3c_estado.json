@@ -105,8 +105,14 @@
       "retorno_dia": 0.007343,
       "retorno_acumulado": -0.021409,
       "modo": "intraday"
+    },
+    {
+      "data": "2026-12-24",
+      "retorno_dia": -0.0,
+      "retorno_acumulado": -0.021409,
+      "modo": "intraday"
     }
   ],
-  "ultima_atualizacao": "2026-12-23T23:56:28",
+  "ultima_atualizacao": "2026-12-24T01:09:01",
   "modo_ultima_atualizacao": "intraday"
 }
