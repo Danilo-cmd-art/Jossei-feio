@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "n_carteiras": 134,
+    "n_carteiras": 135,
     "versao_formula": "v2"
   },
   "carteiras": [
@@ -6019,6 +6019,51 @@
       ],
       "n_posicoes": 5,
       "retorno_carteira": -0.008411
+    },
+    {
+      "semana": "2026-W52",
+      "data_formacao": "2026-12-21",
+      "data_corte_dados": "2026-12-18",
+      "data_vigencia_fim": "2026-12-23",
+      "tickers": [
+        {
+          "ticker": "ALLD3",
+          "score": 75.0,
+          "preco_entrada": 7.599999904632568,
+          "preco_saida": 7.679999828338623,
+          "retorno_semana": 0.010526
+        },
+        {
+          "ticker": "FIQE3",
+          "score": 73.75,
+          "preco_entrada": 7.039999961853027,
+          "preco_saida": 7.110000133514404,
+          "retorno_semana": 0.009943
+        },
+        {
+          "ticker": "BEEF3",
+          "score": 61.25,
+          "preco_entrada": 3.9100000858306885,
+          "preco_saida": 3.809999942779541,
+          "retorno_semana": -0.025575
+        },
+        {
+          "ticker": "MGLU3",
+          "score": 52.5,
+          "preco_entrada": 8.949999809265137,
+          "preco_saida": 8.960000038146973,
+          "retorno_semana": 0.001117
+        },
+        {
+          "ticker": "PFRM3",
+          "score": 52.5,
+          "preco_entrada": 8.035860061645508,
+          "preco_saida": 7.739999771118164,
+          "retorno_semana": -0.036818
+        }
+      ],
+      "n_posicoes": 5,
+      "retorno_carteira": -0.008161
     }
   ]
 }
