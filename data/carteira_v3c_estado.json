@@ -18,8 +18,8 @@
       "preco_ref_dia": 7.110000133514404,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.110000133514404,
-      "ret_acumulado": 0.0,
+      "preco_atual": 7.079999923706055,
+      "ret_acumulado": -0.004219,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -33,8 +33,8 @@
       "preco_ref_dia": 7.679999828338623,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.5,
-      "ret_acumulado": -0.023437,
+      "preco_atual": 7.690000057220459,
+      "ret_acumulado": 0.001302,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -48,8 +48,8 @@
       "preco_ref_dia": 7.489999771118164,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.099999904632568,
-      "ret_acumulado": -0.052069,
+      "preco_atual": 7.0,
+      "ret_acumulado": -0.065421,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -63,8 +63,8 @@
       "preco_ref_dia": 7.739999771118164,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 7.800000190734863,
-      "ret_acumulado": 0.007752,
+      "preco_atual": 7.809999942779541,
+      "ret_acumulado": 0.009044,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -78,8 +78,8 @@
       "preco_ref_dia": 11.460000038146973,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 11.239999771118164,
-      "ret_acumulado": -0.019197,
+      "preco_atual": 11.350000381469727,
+      "ret_acumulado": -0.009599,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -96,11 +96,11 @@
     },
     {
       "data": "2026-12-29",
-      "retorno_dia": -0.0,
-      "retorno_acumulado": -0.01739,
+      "retorno_dia": 0.003675,
+      "retorno_acumulado": -0.013778,
       "modo": "intraday"
     }
   ],
-  "ultima_atualizacao": "2026-12-29T03:28:14",
+  "ultima_atualizacao": "2026-12-29T20:37:22",
   "modo_ultima_atualizacao": "intraday"
 }
