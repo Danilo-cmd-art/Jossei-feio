@@ -10,7 +10,7 @@
     "versao_formula": "v3c",
     "stop_loss_pct": -0.05,
     "redistribuicao": "positivas_cap_2x",
-    "ultima_atualizacao": "2026-12-29T02:44:49",
+    "ultima_atualizacao": "2026-12-29T03:28:14",
     "modo_atualizacao": "intraday"
   },
   "tickers": [
@@ -82,7 +82,7 @@
       "retorno_acumulado": -0.01739,
       "modo": "intraday",
       "benchmarks": {
-        "ibov": 0.006338696556088097,
+        "ibov": 0.0063394498177107295,
         "smll": -0.004856858727516067,
         "cdi": 0.0010160179420943827
       }
@@ -93,7 +93,7 @@
       "retorno_acumulado": -0.01739,
       "modo": "intraday",
       "benchmarks": {
-        "ibov": 0.006338696556088097,
+        "ibov": 0.0063394498177107295,
         "smll": -0.004856858727516067,
         "cdi": 0.0010160179420943827
       }
