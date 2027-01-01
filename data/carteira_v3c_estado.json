@@ -63,8 +63,8 @@
       "preco_ref_dia": 7.739999771118164,
       "peso_atual": 0.2,
       "ativo": true,
-      "preco_atual": 8.09000015258789,
-      "ret_acumulado": 0.04522,
+      "preco_atual": 8.100000381469727,
+      "ret_acumulado": 0.046512,
       "preco_stop": null,
       "data_stop": null,
       "ret_no_stop": null
@@ -114,11 +114,11 @@
     },
     {
       "data": "2027-01-01",
-      "retorno_dia": -0.000256,
-      "retorno_acumulado": 0.010973,
+      "retorno_dia": -0.0,
+      "retorno_acumulado": 0.011232,
       "modo": "intraday"
     }
   ],
-  "ultima_atualizacao": "2027-01-01T22:36:08",
+  "ultima_atualizacao": "2027-01-01T23:19:57",
   "modo_ultima_atualizacao": "intraday"
 }
